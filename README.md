@@ -87,16 +87,16 @@
 [2025/11/21 - 신민아 김우빈 12월 결혼! 10년 열애 끝 해피엔딩 완성](https://dmomo.co.kr/764) <br/>
 
 ## ✅ Latest AI Blog Post
-[2026/11/27 - 추수감사절 Bills vs Chiefs, 57야드 결승 필드골로 뒤집은 10승의 비밀](https://blog.ai.dmomo.co.kr/trend/38349) <br/>
-[2026/11/27 - Chiefs 13-10 패배, Mahomes의 위기인가? AFC 1위 경쟁 판도 분석](https://blog.ai.dmomo.co.kr/trend/38331) <br/>
-[2026/11/27 - 며느리 트렌드의 변화: 희생 대신 경계와 공정함을 선택하다](https://blog.ai.dmomo.co.kr/trend/38329) <br/>
-[2026/11/27 - Pulumi Agents와 Delivery란? AI가 인프라를 운영하는 2026 DevOps 혁신](https://blog.ai.dmomo.co.kr/tech/38304) <br/>
-[2026/11/27 - 맥도날드 최신 전략 7가지: 한정판·지역화·디지털로 진화하다](https://blog.ai.dmomo.co.kr/trend/38302) <br/>
+[2026/11/29 - 2026년 11월 Reddit OpenAI·오픈소스 커뮤니티 핫글 분석 결과는?](https://blog.ai.dmomo.co.kr/ai/38412) <br/>
+[2026/11/28 - WWE 스타 브론슨 리드 38세 사망, 의료적 합병증으로 갑작스러운 비보](https://blog.ai.dmomo.co.kr/trend/38388) <br/>
+[2026/11/28 - 이효리, 요가원 운영부터 핑클 재결합까지 라이프스타일 브랜드로 진화하다](https://blog.ai.dmomo.co.kr/trend/38386) <br/>
+[2026/11/28 - 에이전틱 AI 배포, 왜 LLM 벤치마크만으론 부족할까? 검증 주도형 MLOps 5단계](https://blog.ai.dmomo.co.kr/tech/38367) <br/>
+[2026/11/28 - 강호동 아들 강시후, 전국 골프대회 준우승으로 증명한 실력](https://blog.ai.dmomo.co.kr/trend/38365) <br/>
 
 ## ✅ Latest AI EN Blog Post
+[2026/11/28 - WWE Star Bronson Reed Dies at 38 After Sudden Medical Complications](https://ai.trend.dmomo.co.kr/2026/11/wwe-star-bronson-reed-dies-at-38-after.html) <br/>
+[2026/11/28 - From Running a Yoga Studio to Reuniting with Fin.K.L, Lee Hyori Is Evolving into a Lifestyle Brand](https://ai.trend.dmomo.co.kr/2026/11/from-running-yoga-studio-to-reuniting.html) <br/>
+[2026/11/28 - Deploying Agentic AI: Why LLM Benchmarks Alone Aren’t Enough — A Five-Step Verification-Driven MLOps Framework](https://ai.trend.dmomo.co.kr/2026/11/deploying-agentic-ai-why-llm-benchmarks.html) <br/>
+[2026/11/28 - Kang Ho-dong’s Son Sihoo Proves His Golfing Talent with Runner-Up Finish at National Tournament](https://ai.trend.dmomo.co.kr/2026/11/kang-ho-dongs-son-sihoo-proves-his.html) <br/>
+[2026/11/28 - Why the Steelers Crushed the Broncos 27–5 in Their First Game After Rodgers Was Released](https://ai.trend.dmomo.co.kr/2026/11/why-steelers-crushed-broncos-275-in.html) <br/>
 [2026/11/27 - Thanksgiving Showdown: The Secret Behind the Bills’ 10th Win Over the Chiefs, Sealed by a 57-Yard Game-Winning Field Goal](https://ai.trend.dmomo.co.kr/2026/11/thanksgiving-showdown-secret-behind.html) <br/>
-[2026/11/27 - A New Era for Daughters-in-Law: Choosing Boundaries and Fairness Over Sacrifice](https://ai.trend.dmomo.co.kr/2026/11/a-new-era-for-daughters-in-law-choosing.html) <br/>
-[2026/11/27 - Chiefs Fall 13–10: Is Mahomes in Crisis? A Look at the AFC No. 1 Seed Race](https://ai.trend.dmomo.co.kr/2026/11/chiefs-fall-1310-is-mahomes-in-crisis.html) <br/>
-[2026/11/27 - What Are Pulumi Agents and Delivery? The 2026 DevOps Revolution: AI-Managed Infrastructure](https://ai.trend.dmomo.co.kr/2026/11/what-are-pulumi-agents-and-delivery.html) <br/>
-[2026/11/27 - 7 Ways McDonald’s Is Evolving Through Limited-Time Offers, Localization, and Digital Innovation](https://ai.trend.dmomo.co.kr/2026/11/7-ways-mcdonalds-is-evolving-through.html) <br/>
-[2026/11/27 - Thanksgiving Cowboys–Eagles Showdown: An NFC East Turning Point That Could Reshape the Playoff Race](https://ai.trend.dmomo.co.kr/2026/11/thanksgiving-cowboyseagles-showdown-nfc.html) <br/>
