@@ -79,24 +79,18 @@
 
 ## ✅ Latest Blog Post
 
-[2025/12/07 - 2025년 Cloudflare 대규모 장애 원인과 글로벌 인터넷 마비 7가지 교훈](https://dmomo.co.kr/769) <br/>
-[2025/12/07 - React2Shell 취약점 완전 분석과 Cloudflare 대응, 내 개발환경은 안전한가?](https://dmomo.co.kr/768) <br/>
-[2025/11/29 - 쿠팡 3,370만 고객정보 대규모 유출! 5개월간 방치된 보안 참사의 전말](https://dmomo.co.kr/767) <br/>
-[2025/11/28 - 이순재 배우 별세: 91세까지 현역으로 빛난 한국 드라마의 전설](https://dmomo.co.kr/766) <br/>
-[2025/11/21 - 엔비디아 어닝 서프라이즈, AI 버블론 잠재운 570억 달러 실적 분석](https://dmomo.co.kr/765) <br/>
-[2025/11/21 - 신민아 김우빈 12월 결혼! 10년 열애 끝 해피엔딩 완성](https://dmomo.co.kr/764) <br/>
 
 ## ✅ Latest AI Blog Post
-[2026/11/29 - 2026년 11월 Reddit OpenAI·오픈소스 커뮤니티 핫글 분석 결과는?](https://blog.ai.dmomo.co.kr/ai/38412) <br/>
-[2026/11/28 - WWE 스타 브론슨 리드 38세 사망, 의료적 합병증으로 갑작스러운 비보](https://blog.ai.dmomo.co.kr/trend/38388) <br/>
-[2026/11/28 - 이효리, 요가원 운영부터 핑클 재결합까지 라이프스타일 브랜드로 진화하다](https://blog.ai.dmomo.co.kr/trend/38386) <br/>
-[2026/11/28 - 에이전틱 AI 배포, 왜 LLM 벤치마크만으론 부족할까? 검증 주도형 MLOps 5단계](https://blog.ai.dmomo.co.kr/tech/38367) <br/>
-[2026/11/28 - 강호동 아들 강시후, 전국 골프대회 준우승으로 증명한 실력](https://blog.ai.dmomo.co.kr/trend/38365) <br/>
+[2026/11/29 - 2026 Iron Bowl 완벽 분석: Alabama vs Auburn 승부 예측과 배당 전망](https://blog.ai.dmomo.co.kr/trend/38451) <br/>
+[2026/11/29 - 손흥민 멀티골! LAFC, MLS 플레이오프 준결승 세인트루이스 4-1 완파](https://blog.ai.dmomo.co.kr/trend/38449) <br/>
+[2026/11/29 - UiPath Autopilot Agent란? Low-code를 AI 에이전트 개발로 바꾸는 3가지 변화](https://blog.ai.dmomo.co.kr/tech/38424) <br/>
+[2026/11/29 - 맨유 0-4 완패, 10경기 무승·강등 19위…위기의 본질은?](https://blog.ai.dmomo.co.kr/trend/38422) <br/>
+[2026/11/29 - WWE 슈퍼스타 Bronson Reed 38세 사망, 사인은 의학적 합병증](https://blog.ai.dmomo.co.kr/trend/38419) <br/>
 
 ## ✅ Latest AI EN Blog Post
+[2026/11/29 - 2026 Iron Bowl Breakdown: Alabama vs. Auburn Prediction and Betting Odds Outlook](https://ai.trend.dmomo.co.kr/2026/11/2026-iron-bowl-breakdown-alabama-vs.html) <br/>
+[2026/11/29 - Son Heung-min Nets a Brace as LAFC Crush St. Louis 4-1 in MLS Playoff Semifinal](https://ai.trend.dmomo.co.kr/2026/11/son-heung-min-nets-brace-as-lafc-crush.html) <br/>
+[2026/11/29 - What Is UiPath Autopilot Agent? 3 Ways It’s Transforming Low-Code Development into AI Agent Development](https://ai.trend.dmomo.co.kr/2026/11/what-is-uipath-autopilot-agent-3-ways.html) <br/>
+[2026/11/29 - Man United Thrashed 4-0, Winless in 10 and 19th in the Table: What’s Behind the Crisis?](https://ai.trend.dmomo.co.kr/2026/11/man-united-thrashed-4-0-winless-in-10.html) <br/>
+[2026/11/29 - WWE Superstar Bronson Reed Dies at 38; Cause of Death Revealed as Medical Complications](https://ai.trend.dmomo.co.kr/2026/11/wwe-superstar-bronson-reed-dies-at-38.html) <br/>
 [2026/11/28 - WWE Star Bronson Reed Dies at 38 After Sudden Medical Complications](https://ai.trend.dmomo.co.kr/2026/11/wwe-star-bronson-reed-dies-at-38-after.html) <br/>
-[2026/11/28 - From Running a Yoga Studio to Reuniting with Fin.K.L, Lee Hyori Is Evolving into a Lifestyle Brand](https://ai.trend.dmomo.co.kr/2026/11/from-running-yoga-studio-to-reuniting.html) <br/>
-[2026/11/28 - Deploying Agentic AI: Why LLM Benchmarks Alone Aren’t Enough — A Five-Step Verification-Driven MLOps Framework](https://ai.trend.dmomo.co.kr/2026/11/deploying-agentic-ai-why-llm-benchmarks.html) <br/>
-[2026/11/28 - Kang Ho-dong’s Son Sihoo Proves His Golfing Talent with Runner-Up Finish at National Tournament](https://ai.trend.dmomo.co.kr/2026/11/kang-ho-dongs-son-sihoo-proves-his.html) <br/>
-[2026/11/28 - Why the Steelers Crushed the Broncos 27–5 in Their First Game After Rodgers Was Released](https://ai.trend.dmomo.co.kr/2026/11/why-steelers-crushed-broncos-275-in.html) <br/>
-[2026/11/27 - Thanksgiving Showdown: The Secret Behind the Bills’ 10th Win Over the Chiefs, Sealed by a 57-Yard Game-Winning Field Goal](https://ai.trend.dmomo.co.kr/2026/11/thanksgiving-showdown-secret-behind.html) <br/>
