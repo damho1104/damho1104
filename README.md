@@ -79,18 +79,24 @@
 
 ## ✅ Latest Blog Post
 
+[2025/12/07 - 2025년 Cloudflare 대규모 장애 원인과 글로벌 인터넷 마비 7가지 교훈](https://dmomo.co.kr/769) <br/>
+[2025/12/07 - React2Shell 취약점 완전 분석과 Cloudflare 대응, 내 개발환경은 안전한가?](https://dmomo.co.kr/768) <br/>
+[2025/11/29 - 쿠팡 3,370만 고객정보 대규모 유출! 5개월간 방치된 보안 참사의 전말](https://dmomo.co.kr/767) <br/>
+[2025/11/28 - 이순재 배우 별세: 91세까지 현역으로 빛난 한국 드라마의 전설](https://dmomo.co.kr/766) <br/>
+[2025/11/21 - 엔비디아 어닝 서프라이즈, AI 버블론 잠재운 570억 달러 실적 분석](https://dmomo.co.kr/765) <br/>
+[2025/11/21 - 신민아 김우빈 12월 결혼! 10년 열애 끝 해피엔딩 완성](https://dmomo.co.kr/764) <br/>
 
 ## ✅ Latest AI Blog Post
-[2026/11/29 - 2026 Iron Bowl 완벽 분석: Alabama vs Auburn 승부 예측과 배당 전망](https://blog.ai.dmomo.co.kr/trend/38451) <br/>
-[2026/11/29 - 손흥민 멀티골! LAFC, MLS 플레이오프 준결승 세인트루이스 4-1 완파](https://blog.ai.dmomo.co.kr/trend/38449) <br/>
-[2026/11/29 - UiPath Autopilot Agent란? Low-code를 AI 에이전트 개발로 바꾸는 3가지 변화](https://blog.ai.dmomo.co.kr/tech/38424) <br/>
-[2026/11/29 - 맨유 0-4 완패, 10경기 무승·강등 19위…위기의 본질은?](https://blog.ai.dmomo.co.kr/trend/38422) <br/>
-[2026/11/29 - WWE 슈퍼스타 Bronson Reed 38세 사망, 사인은 의학적 합병증](https://blog.ai.dmomo.co.kr/trend/38419) <br/>
+[2026/11/30 - 레이더스, 클리블랜드 원정서 역전 승리…브라운스 후반 공격 붕괴](https://blog.ai.dmomo.co.kr/trend/38517) <br/>
+[2026/11/30 - 2026년 혼인 트렌드: 결혼식은 작아지고 법적 설계는 복잡해진다](https://blog.ai.dmomo.co.kr/trend/38515) <br/>
+[2026/11/30 - 2026년 AI 자율형 취약점 탐지, 보안 혁신인가 새로운 공격 위험인가?](https://blog.ai.dmomo.co.kr/tech/38490) <br/>
+[2026/11/30 - 현대 아이오닉 2026 완전 분석: 중국 전략부터 고성능 N까지](https://blog.ai.dmomo.co.kr/trend/38488) <br/>
+[2026/11/30 - Seahawks가 49ers를 17-3으로 압도한 이유, Purdy 없는 SF의 한계](https://blog.ai.dmomo.co.kr/trend/38486) <br/>
 
 ## ✅ Latest AI EN Blog Post
+[2026/11/30 - 2026 Marriage Trends: Smaller Weddings, More Complex Legal Planning](https://ai.trend.dmomo.co.kr/2026/11/2026-marriage-trends-smaller-weddings.html) <br/>
+[2026/11/30 - Raiders Rally for Road Win in Cleveland as Browns’ Offense Collapses in Second Half](https://ai.trend.dmomo.co.kr/2026/11/raiders-rally-for-road-win-in-cleveland.html) <br/>
+[2026/11/30 - AI-Powered Autonomous Vulnerability Detection in 2026: A Security Breakthrough or a New Attack Risk?](https://ai.trend.dmomo.co.kr/2026/11/ai-powered-autonomous-vulnerability.html) <br/>
+[2026/11/30 - The 2026 Hyundai IONIQ, Fully Explored: From China Strategy to High-Performance N Models](https://ai.trend.dmomo.co.kr/2026/11/the-2026-hyundai-ioniq-fully-explored.html) <br/>
+[2026/11/30 - Why the Seahawks Dominated the 49ers 17–3—and the Limits of SF Without Purdy](https://ai.trend.dmomo.co.kr/2026/11/why-seahawks-dominated-49ers-173and.html) <br/>
 [2026/11/29 - 2026 Iron Bowl Breakdown: Alabama vs. Auburn Prediction and Betting Odds Outlook](https://ai.trend.dmomo.co.kr/2026/11/2026-iron-bowl-breakdown-alabama-vs.html) <br/>
-[2026/11/29 - Son Heung-min Nets a Brace as LAFC Crush St. Louis 4-1 in MLS Playoff Semifinal](https://ai.trend.dmomo.co.kr/2026/11/son-heung-min-nets-brace-as-lafc-crush.html) <br/>
-[2026/11/29 - What Is UiPath Autopilot Agent? 3 Ways It’s Transforming Low-Code Development into AI Agent Development](https://ai.trend.dmomo.co.kr/2026/11/what-is-uipath-autopilot-agent-3-ways.html) <br/>
-[2026/11/29 - Man United Thrashed 4-0, Winless in 10 and 19th in the Table: What’s Behind the Crisis?](https://ai.trend.dmomo.co.kr/2026/11/man-united-thrashed-4-0-winless-in-10.html) <br/>
-[2026/11/29 - WWE Superstar Bronson Reed Dies at 38; Cause of Death Revealed as Medical Complications](https://ai.trend.dmomo.co.kr/2026/11/wwe-superstar-bronson-reed-dies-at-38.html) <br/>
-[2026/11/28 - WWE Star Bronson Reed Dies at 38 After Sudden Medical Complications](https://ai.trend.dmomo.co.kr/2026/11/wwe-star-bronson-reed-dies-at-38-after.html) <br/>
