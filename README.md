@@ -58,14 +58,14 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
     <tr>
       <td width="60%" align="center" valign="middle">
         <picture>
-          <source srcset="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged,prs_merged_percentage&amp;bg_color=00000000&amp;hide_border=true&amp;theme=github_dark" media="(prefers-color-scheme: dark)">
-          <source srcset="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged,prs_merged_percentage&amp;bg_color=00000000&amp;hide_border=true&amp;theme=buefy">
+          <source srcset="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged%2Cprs_merged_percentage&amp;bg_color=00000000&amp;hide_border=true&amp;theme=github_dark" media="(prefers-color-scheme: dark)">
+          <source srcset="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged%2Cprs_merged_percentage&amp;bg_color=00000000&amp;hide_border=true&amp;theme=buefy">
           <img src="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged,prs_merged_percentage&amp;bg_color=00000000" width="100%" alt="GitHub 활동 통계">
         </picture>
       </td>
       <td width="40%" align="center" valign="middle">
         <picture>
-          <source srcset="https://github-readme-stats-cyyin.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000&amp;exclude_repo=LLVM-Study&amp;hide=LLVM,Assembly&amp;hide_border=true&amp;theme=github_dark" media="(prefers-color-scheme: dark)">
+          <source srcset="https://github-readme-stats-cyyin.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000&amp;exclude_repo=LLVM-Study&amp;hide=LLVM%2CAssembly&amp;hide_border=true&amp;theme=github_dark" media="(prefers-color-scheme: dark)">
           <img src="https://github-readme-stats-cyyin.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000&amp;exclude_repo=LLVM-Study&amp;hide=LLVM,Assembly&amp;hide_border=true&amp;theme=buefy" width="100%" alt="Most Used Languages">
         </picture>
       </td>
