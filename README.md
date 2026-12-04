@@ -15,7 +15,7 @@
 - Web Infra DevOps Developer
 
 ## 📰 CV
-- [Click](https://resume.dmomo.net/damho.lee/resume)  
+- [Click](https://resume.dmomo.ai.kr/damho1104/resume)  
 
 ## 📘 Resume
 - [Click](https://damho1104.notion.site/8af3191b9815406d95708d9a0cea5a9e)  
