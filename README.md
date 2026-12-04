@@ -15,7 +15,7 @@
 - Web Infra DevOps Developer
 
 ## 📰 CV
-- [Click](https://resume.dmomo.ai.kr/damho1104/resume)  
+- [Click](https://resume.dmomo.net/damho.lee/resume)  
 
 ## 📘 Resume
 - [Click](https://damho1104.notion.site/8af3191b9815406d95708d9a0cea5a9e)  
@@ -87,16 +87,16 @@
 [2025/11/21 - 신민아 김우빈 12월 결혼! 10년 열애 끝 해피엔딩 완성](https://dmomo.co.kr/764) <br/>
 
 ## ✅ Latest AI Blog Post
+[2026/12/04 - DEWA, 21개 공공서비스를 5개월 만에 Agentic AI로 전환한 비결은?](https://blog.ai.dmomo.co.kr/tech/38716) <br/>
 [2026/12/03 - NVIDIA Groq 3 LPX 양자 오류 정정, 디코딩 속도 14배 높인 비결은?](https://blog.ai.dmomo.co.kr/tech/38662) <br/>
 [2026/12/02 - AWS Greenlight란? AI Agent의 위험한 행동을 실행 전에 차단하는 보안 기술](https://blog.ai.dmomo.co.kr/tech/38607) <br/>
 [2026/12/01 - Google Cloud–Azure 전용 연결, 멀티클라우드 네트워크의 판을 바꿀까? (1Gbps·비용·제약 총정리)](https://blog.ai.dmomo.co.kr/tech/38547) <br/>
 [2026/11/30 - 레이더스, 클리블랜드 원정서 역전 승리…브라운스 후반 공격 붕괴](https://blog.ai.dmomo.co.kr/trend/38517) <br/>
-[2026/11/30 - 2026년 혼인 트렌드: 결혼식은 작아지고 법적 설계는 복잡해진다](https://blog.ai.dmomo.co.kr/trend/38515) <br/>
 
 ## ✅ Latest AI EN Blog Post
+[2026/12/04 - How Did DEWA Transform 21 Public Services with Agentic AI in Just Five Months?](https://ai.trend.dmomo.co.kr/2026/12/how-did-dewa-transform-21-public.html) <br/>
 [2026/12/03 - What’s the Secret Behind NVIDIA Groq 3 LPX’s 14× Faster Quantum Error-Correction Decoding?](https://ai.trend.dmomo.co.kr/2026/12/whats-secret-behind-nvidia-groq-3-lpxs.html) <br/>
 [2026/12/02 - What Is AWS Greenlight? Security That Stops AI Agents from Taking Dangerous Actions Before They Happen](https://ai.trend.dmomo.co.kr/2026/12/what-is-aws-greenlight-security-that.html) <br/>
 [2026/12/01 - Will Dedicated Google Cloud–Azure Connectivity Change the Multicloud Networking Game? A Complete Guide to 1 Gbps, Costs, and Limitations](https://ai.trend.dmomo.co.kr/2026/11/will-dedicated-google-cloudazure.html) <br/>
 [2026/11/30 - 2026 Marriage Trends: Smaller Weddings, More Complex Legal Planning](https://ai.trend.dmomo.co.kr/2026/11/2026-marriage-trends-smaller-weddings.html) <br/>
 [2026/11/30 - Raiders Rally for Road Win in Cleveland as Browns’ Offense Collapses in Second Half](https://ai.trend.dmomo.co.kr/2026/11/raiders-rally-for-road-win-in-cleveland.html) <br/>
-[2026/11/30 - AI-Powered Autonomous Vulnerability Detection in 2026: A Security Breakthrough or a New Attack Risk?](https://ai.trend.dmomo.co.kr/2026/11/ai-powered-autonomous-vulnerability.html) <br/>
