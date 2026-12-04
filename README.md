@@ -3,7 +3,7 @@
 코드의 문제를 찾는 정적 분석 도구와 웹 백엔드를 개발해 왔습니다.<br>
 다양한 개인 프로젝트를 진행하고 있고, 홈랩에서 서비스 배포와 운영을 자동화합니다.
 
-[![CV](https://img.shields.io/badge/CV-1F2328?style=flat&logo=readdotcv&logoColor=white)](https://resume.dmomo.ai.kr/damho1104/resume) [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damho1104/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:damho1104@gmail.com) [![Instagram](https://img.shields.io/badge/Instargram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/damho1104/)
+[![CV](https://img.shields.io/badge/CV-1F2328?style=flat&logo=readdotcv&logoColor=white)](https://resume.dmomo.ai.kr/damho1104/resume) [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damho1104/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:damho1104@gmail.com) [![Instagram](https://img.shields.io/badge/Instargram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/damho1104/) [![hits](https://myhits.vercel.app/api/hit/https%3A%2F%2Fmyhits.vercel.app?color=green&label=hits&size=small)](https://myhits.vercel.app)
 
 ## 프로젝트
 
@@ -53,15 +53,42 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ## GitHub 활동
 
-<p>
-  <img src="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged,prs_merged_percentage&amp;bg_color=00000000" height="150" alt="GitHub 활동 통계">
-  <picture>
-    <source srcset="https://github-readme-stats-cyyin.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000" height="150" alt="GitHub에서 많이 사용한 언어">
-  </picture>
-</p>
+<table width="100%" aria-label="GitHub 활동 통계와 사용 언어">
+  <tbody>
+    <tr>
+      <td width="60%" align="center" valign="middle">
+        <picture>
+          <source srcset="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged,prs_merged_percentage&amp;bg_color=00000000&amp;hide_border=true&amp;theme=github_dark" media="(prefers-color-scheme: dark)">
+          <source srcset="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged,prs_merged_percentage&amp;bg_color=00000000&amp;hide_border=true&amp;theme=buefy">
+          <img src="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged,prs_merged_percentage&amp;bg_color=00000000" width="100%" alt="GitHub 활동 통계">
+        </picture>
+      </td>
+      <td width="40%" align="center" valign="middle">
+        <picture>
+          <source srcset="https://github-readme-stats-cyyin.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000&amp;exclude_repo=LLVM-Study&amp;hide=LLVM,Assembly&amp;hide_border=true&amp;theme=github_dark" media="(prefers-color-scheme: dark)">
+          <img src="https://github-readme-stats-cyyin.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000&amp;exclude_repo=LLVM-Study&amp;hide=LLVM,Assembly&amp;hide_border=true&amp;theme=buefy" width="100%" alt="Most Used Languages">
+        </picture>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
-[![hits](https://myhits.vercel.app/api/hit/https%3A%2F%2Fmyhits.vercel.app?color=green&label=hits&size=small)](https://myhits.vercel.app)
+### Top Repositories
+
+<p align="center">
+  <a href="https://github.com/damho1104/synology-markdown-note">
+    <picture>
+      <source srcset="https://github-stats-extended.vercel.app/api/pin/?username=damho1104&amp;repo=synology-markdown-note&amp;theme=dark_github_repocard" media="(prefers-color-scheme: dark)">
+      <img src="https://github-stats-extended.vercel.app/api/pin/?username=damho1104&amp;repo=synology-markdown-note&amp;theme=light_github_repocard" width="48%" alt="Synology Markdown Note 저장소">
+    </picture>
+  </a>
+  <a href="https://github.com/damho1104/Screen-Capture-Chrome-Extension">
+    <picture>
+      <source srcset="https://github-stats-extended.vercel.app/api/pin/?username=damho1104&amp;repo=Screen-Capture-Chrome-Extension&amp;theme=dark_github_repocard" media="(prefers-color-scheme: dark)">
+      <img src="https://github-stats-extended.vercel.app/api/pin/?username=damho1104&amp;repo=Screen-Capture-Chrome-Extension&amp;theme=light_github_repocard" width="48%" alt="Screen Capture Chrome Extension 저장소">
+    </picture>
+  </a>
+</p>
 
 ## 블로그
 
