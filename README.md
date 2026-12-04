@@ -1,102 +1,98 @@
+![Damho Lee — Static analysis / Backend / Self-hosting](profile-cover.png)
 
-# 💻 Damho Lee
+코드의 문제를 찾는 정적 분석 도구와 웹 백엔드를 개발해 왔습니다.<br>
+다양한 개인 프로젝트를 진행하고 있고, 홈랩에서 서비스 배포와 운영을 자동화합니다.
 
-[![hits](https://myhits.vercel.app/api/hit/https%3A%2F%2Fmyhits.vercel.app?color=green&label=hits&size=small)](https://myhits.vercel.app)  
+[![CV](https://img.shields.io/badge/CV-1F2328?style=flat&logo=readdotcv&logoColor=white)](https://resume.dmomo.ai.kr/damho1104/resume) [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damho1104/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:damho1104@gmail.com) [![Instagram](https://img.shields.io/badge/Instargram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/damho1104/)
 
-[![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damho1104/)
-[![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:damho1104@gmail.com)
-[![Instagram](https://img.shields.io/badge/Instargram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/damho1104/)
-[![Blog](https://img.shields.io/badge/Blog-%23000000.svg?style=flat&logo=Tistory&logoColor=white)](https://dmomo.co.kr/)
-[![Blog](https://img.shields.io/badge/Blog-%23000000.svg?style=flat&logo=WordPress&logoColor=white)](https://blog.ai.dmomo.co.kr/)
+## 프로젝트
 
-## 📃 My Jobs
-- Static Analysis Developer
-- Web Backend Developer
-- Web Infra DevOps Developer
+<table>
+<thead>
+<tr>
+<th width="50%" align="left"><a href="https://github.com/damho1104/synology-markdown-note">Synology Markdown Note</a></th>
+<th width="50%" align="left"><a href="https://lotto.dmomo.ai.kr/">로또 매니저</a></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td valign="top">
+<code>macOS</code> <code>Web</code> <code>CLI</code>
+<br><br>
+Synology Note Station의 노트를 Markdown으로 편집하는 오픈소스 도구입니다.
+<br><br>
+<a href="https://github.com/damho1104/synology-markdown-note/releases/latest">최신 릴리스 ↗</a>
+</td>
+<td valign="top">
+<code>Android</code> <code>Web</code>
+<br><br>
+로또 번호 추천과 추첨 결과 알림을 제공하는 서비스입니다.
+<br><br>
+<a href="https://lotto.dmomo.ai.kr/">서비스 보기 ↗</a>
+</td>
+</tr>
+</tbody>
+</table>
 
-## 📰 CV
-- [Click](https://resume.dmomo.ai.kr/damho1104/resume)  
+## 홈랩
 
-## 📘 Resume
-- [Click](https://damho1104.notion.site/8af3191b9815406d95708d9a0cea5a9e)  
+Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합니다. 외부에서는 Tailscale로 내부 서비스에 접속합니다.
 
-## 🌐 Blog
-- [IT Blog](https://dmomo.co.kr/)
-- [AI Blog](https://blog.ai.dmomo.co.kr/)
-- [AI EN Blog](https://ai.trend.dmomo.co.kr/)
+[![홈랩 인프라 구성도](https://nextcloud.dmomo.net/apps/files_sharing/publicpreview/EtWDB9RaEXyf4FT?file=/&fileId=142416&x=6016&y=3384&a=true&etag=eee0bc0c4308201c786211582fdbc678)](https://dmomo.co.kr/444)
 
-## 📣 My Service
-- [로또 매니저(로또 번호 AI 추천 및 당첨 알림 서비스 App)](https://lotto.dmomo.ai.kr/)  
+[인프라 구성 소개 ↗](https://dmomo.co.kr/444)
 
-## 💪 Technical Skills
-### Languages & Frameworks
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB.svg?&style=flat&logo=Python&logoColor=white)
-![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white)
-![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=flat&logo=Kotlin&logoColor=white)
-![Shell Script](https://img.shields.io/badge/Shell_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white)  
-  
-![LLVM](https://img.shields.io/badge/LLVM/Clang-000B1D.svg?&style=flat&logo=LLVM&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=flat&logo=flask&logoColor=white)
-![Spring](https://img.shields.io/badge/Springboot-%236DB33F.svg?style=flat&logo=spring&logoColor=white)
-  
-  
-### IDE(s)
-![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=flat&logo=visual-studio&logoColor=white) 
-![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white)
-![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=flat&logo=intellij-idea&logoColor=white) 
-![PyCharm](https://img.shields.io/badge/PyCharm-143?style=flat&logo=pycharm&logoColor=black&color=black&labelColor=green) 
+## 기술 스택
 
+| 분야 | 기술 |
+| :--- | :--- |
+| **언어 · 프레임워크** | ![C](https://img.shields.io/badge/c-%2300599C.svg?style=flat&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB.svg?&style=flat&logo=Python&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=flat&logo=openjdk&logoColor=white) ![Kotlin](https://img.shields.io/badge/Kotlin-%237F52FF.svg?style=flat&logo=Kotlin&logoColor=white) ![Shell Script](https://img.shields.io/badge/Shell_script-%23121011.svg?style=flat&logo=gnu-bash&logoColor=white) ![LLVM](https://img.shields.io/badge/LLVM/Clang-000B1D.svg?&style=flat&logo=LLVM&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=flat&logo=fastapi) ![Flask](https://img.shields.io/badge/Flask-%23000.svg?style=flat&logo=flask&logoColor=white) ![Spring](https://img.shields.io/badge/Springboot-%236DB33F.svg?style=flat&logo=spring&logoColor=white) |
+| **개발 환경** | ![Visual Studio](https://img.shields.io/badge/Visual%20Studio-5C2D91.svg?style=flat&logo=visual-studio&logoColor=white) ![Visual Studio Code](https://img.shields.io/badge/Visual%20Studio%20Code-0078d7.svg?style=flat&logo=visual-studio-code&logoColor=white) ![IntelliJ IDEA](https://img.shields.io/badge/IntelliJIDEA-000000.svg?style=flat&logo=intellij-idea&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-143?style=flat&logo=pycharm&logoColor=black&color=black&labelColor=green) |
+| **도구** | ![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=flat&logo=cmake&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white) ![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=flat&logo=Raspberry-Pi) ![Vagrant](https://img.shields.io/badge/Vagrant-%231563FF.svg?style=flat&logo=vagrant&logoColor=white) |
+| **운영체제** | ![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white) ![Cent OS](https://img.shields.io/badge/Cent%20OS-002260?style=flat&logo=centos&logoColor=F0F0F0) |
 
-### Tools
-![CMake](https://img.shields.io/badge/CMake-%23008FBA.svg?style=flat&logo=cmake&logoColor=white)
-![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=flat&logo=docker&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=flat&logo=notion&logoColor=white)
-![Raspberry Pi](https://img.shields.io/badge/-RaspberryPi-C51A4A?style=flat&logo=Raspberry-Pi)
-![Vagrant](https://img.shields.io/badge/Vagrant-%231563FF.svg?style=flat&logo=vagrant&logoColor=white)
+## GitHub 활동
 
+<p>
+  <img src="https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&amp;hide=issues&amp;show_icons=true&amp;show=prs_merged,prs_merged_percentage&amp;bg_color=00000000" height="150" alt="GitHub 활동 통계">
+  <picture>
+    <source srcset="https://github-readme-stats-cyyin.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=damho1104&amp;layout=compact&amp;bg_color=00000000" height="150" alt="GitHub에서 많이 사용한 언어">
+  </picture>
+</p>
 
-### OS
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=flat&logo=windows&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
-![Cent OS](https://img.shields.io/badge/Cent%20OS-002260?style=flat&logo=centos&logoColor=F0F0F0)
+[![hits](https://myhits.vercel.app/api/hit/https%3A%2F%2Fmyhits.vercel.app?color=green&label=hits&size=small)](https://myhits.vercel.app)
 
+## 블로그
 
-## :computer: Stats
-![damho1104 Stats](https://github-readme-stats-cyyin.vercel.app/api?username=damho1104&hide=issues&show_icons=true&show=prs_merged,prs_merged_percentage&bg_color=00000000)  
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=damho1104&layout=compact&bg_color=00000000)
+[![Blog](https://img.shields.io/badge/Blog-%23000000.svg?style=flat&logo=Tistory&logoColor=white)](https://dmomo.co.kr/) [![Blog](https://img.shields.io/badge/Blog-%23000000.svg?style=flat&logo=WordPress&logoColor=white)](https://blog.ai.dmomo.co.kr/) · [AI Blog in English ↗](https://ai.trend.dmomo.co.kr/)
 
+<!-- BLOG-POSTS:START -->
 
-## My Infra
-[Description](https://dmomo.co.kr/444)  
-![infra](https://nextcloud.dmomo.net/apps/files_sharing/publicpreview/EtWDB9RaEXyf4FT?file=/&fileId=142416&x=6016&y=3384&a=true&etag=eee0bc0c4308201c786211582fdbc678)  
+### 기술 블로그
 
+- `2025.12.07` [2025년 Cloudflare 대규모 장애 원인과 글로벌 인터넷 마비 7가지 교훈](https://dmomo.co.kr/769)
+- `2025.12.07` [React2Shell 취약점 완전 분석과 Cloudflare 대응, 내 개발환경은 안전한가?](https://dmomo.co.kr/768)
+- `2025.11.29` [쿠팡 3,370만 고객정보 대규모 유출! 5개월간 방치된 보안 참사의 전말](https://dmomo.co.kr/767)
+- `2025.11.28` [이순재 배우 별세: 91세까지 현역으로 빛난 한국 드라마의 전설](https://dmomo.co.kr/766)
+- `2025.11.21` [엔비디아 어닝 서프라이즈, AI 버블론 잠재운 570억 달러 실적 분석](https://dmomo.co.kr/765)
+- `2025.11.21` [신민아 김우빈 12월 결혼! 10년 열애 끝 해피엔딩 완성](https://dmomo.co.kr/764)
 
+### AI 블로그
 
+- `2026.12.04` [DEWA, 21개 공공서비스를 5개월 만에 Agentic AI로 전환한 비결은?](https://blog.ai.dmomo.co.kr/tech/38716)
+- `2026.12.03` [NVIDIA Groq 3 LPX 양자 오류 정정, 디코딩 속도 14배 높인 비결은?](https://blog.ai.dmomo.co.kr/tech/38662)
+- `2026.12.02` [AWS Greenlight란? AI Agent의 위험한 행동을 실행 전에 차단하는 보안 기술](https://blog.ai.dmomo.co.kr/tech/38607)
+- `2026.12.01` [Google Cloud–Azure 전용 연결, 멀티클라우드 네트워크의 판을 바꿀까? (1Gbps·비용·제약 총정리)](https://blog.ai.dmomo.co.kr/tech/38547)
+- `2026.11.30` [레이더스, 클리블랜드 원정서 역전 승리…브라운스 후반 공격 붕괴](https://blog.ai.dmomo.co.kr/trend/38517)
 
+### AI Blog in English
 
-## ✅ Latest Blog Post
+- `2026.12.04` [How Did DEWA Transform 21 Public Services with Agentic AI in Just Five Months?](https://ai.trend.dmomo.co.kr/2026/12/how-did-dewa-transform-21-public.html)
+- `2026.12.03` [What’s the Secret Behind NVIDIA Groq 3 LPX’s 14× Faster Quantum Error-Correction Decoding?](https://ai.trend.dmomo.co.kr/2026/12/whats-secret-behind-nvidia-groq-3-lpxs.html)
+- `2026.12.02` [What Is AWS Greenlight? Security That Stops AI Agents from Taking Dangerous Actions Before They Happen](https://ai.trend.dmomo.co.kr/2026/12/what-is-aws-greenlight-security-that.html)
+- `2026.12.01` [Will Dedicated Google Cloud–Azure Connectivity Change the Multicloud Networking Game? A Complete Guide to 1 Gbps, Costs, and Limitations](https://ai.trend.dmomo.co.kr/2026/11/will-dedicated-google-cloudazure.html)
+- `2026.11.30` [2026 Marriage Trends: Smaller Weddings, More Complex Legal Planning](https://ai.trend.dmomo.co.kr/2026/11/2026-marriage-trends-smaller-weddings.html)
+- `2026.11.30` [Raiders Rally for Road Win in Cleveland as Browns’ Offense Collapses in Second Half](https://ai.trend.dmomo.co.kr/2026/11/raiders-rally-for-road-win-in-cleveland.html)
 
-[2025/12/07 - 2025년 Cloudflare 대규모 장애 원인과 글로벌 인터넷 마비 7가지 교훈](https://dmomo.co.kr/769) <br/>
-[2025/12/07 - React2Shell 취약점 완전 분석과 Cloudflare 대응, 내 개발환경은 안전한가?](https://dmomo.co.kr/768) <br/>
-[2025/11/29 - 쿠팡 3,370만 고객정보 대규모 유출! 5개월간 방치된 보안 참사의 전말](https://dmomo.co.kr/767) <br/>
-[2025/11/28 - 이순재 배우 별세: 91세까지 현역으로 빛난 한국 드라마의 전설](https://dmomo.co.kr/766) <br/>
-[2025/11/21 - 엔비디아 어닝 서프라이즈, AI 버블론 잠재운 570억 달러 실적 분석](https://dmomo.co.kr/765) <br/>
-[2025/11/21 - 신민아 김우빈 12월 결혼! 10년 열애 끝 해피엔딩 완성](https://dmomo.co.kr/764) <br/>
-
-## ✅ Latest AI Blog Post
-[2026/12/04 - DEWA, 21개 공공서비스를 5개월 만에 Agentic AI로 전환한 비결은?](https://blog.ai.dmomo.co.kr/tech/38716) <br/>
-[2026/12/03 - NVIDIA Groq 3 LPX 양자 오류 정정, 디코딩 속도 14배 높인 비결은?](https://blog.ai.dmomo.co.kr/tech/38662) <br/>
-[2026/12/02 - AWS Greenlight란? AI Agent의 위험한 행동을 실행 전에 차단하는 보안 기술](https://blog.ai.dmomo.co.kr/tech/38607) <br/>
-[2026/12/01 - Google Cloud–Azure 전용 연결, 멀티클라우드 네트워크의 판을 바꿀까? (1Gbps·비용·제약 총정리)](https://blog.ai.dmomo.co.kr/tech/38547) <br/>
-[2026/11/30 - 레이더스, 클리블랜드 원정서 역전 승리…브라운스 후반 공격 붕괴](https://blog.ai.dmomo.co.kr/trend/38517) <br/>
-
-## ✅ Latest AI EN Blog Post
-[2026/12/04 - How Did DEWA Transform 21 Public Services with Agentic AI in Just Five Months?](https://ai.trend.dmomo.co.kr/2026/12/how-did-dewa-transform-21-public.html) <br/>
-[2026/12/03 - What’s the Secret Behind NVIDIA Groq 3 LPX’s 14× Faster Quantum Error-Correction Decoding?](https://ai.trend.dmomo.co.kr/2026/12/whats-secret-behind-nvidia-groq-3-lpxs.html) <br/>
-[2026/12/02 - What Is AWS Greenlight? Security That Stops AI Agents from Taking Dangerous Actions Before They Happen](https://ai.trend.dmomo.co.kr/2026/12/what-is-aws-greenlight-security-that.html) <br/>
-[2026/12/01 - Will Dedicated Google Cloud–Azure Connectivity Change the Multicloud Networking Game? A Complete Guide to 1 Gbps, Costs, and Limitations](https://ai.trend.dmomo.co.kr/2026/11/will-dedicated-google-cloudazure.html) <br/>
-[2026/11/30 - 2026 Marriage Trends: Smaller Weddings, More Complex Legal Planning](https://ai.trend.dmomo.co.kr/2026/11/2026-marriage-trends-smaller-weddings.html) <br/>
-[2026/11/30 - Raiders Rally for Road Win in Cleveland as Browns’ Offense Collapses in Second Half](https://ai.trend.dmomo.co.kr/2026/11/raiders-rally-for-road-win-in-cleveland.html) <br/>
+<!-- BLOG-POSTS:END -->
