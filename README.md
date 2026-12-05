@@ -109,19 +109,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.05` [2026년 겨울 장마 현실화? 롤러코스터 기온 완벽 대비법](https://blog.ai.dmomo.co.kr/trend/38774)
+- `2026.12.05` [존 볼턴 징역 6개월 선고…기밀 가족 전송의 충격적 결말](https://blog.ai.dmomo.co.kr/trend/38772)
 - `2026.12.04` [DEWA, 21개 공공서비스를 5개월 만에 Agentic AI로 전환한 비결은?](https://blog.ai.dmomo.co.kr/tech/38716)
 - `2026.12.03` [NVIDIA Groq 3 LPX 양자 오류 정정, 디코딩 속도 14배 높인 비결은?](https://blog.ai.dmomo.co.kr/tech/38662)
 - `2026.12.02` [AWS Greenlight란? AI Agent의 위험한 행동을 실행 전에 차단하는 보안 기술](https://blog.ai.dmomo.co.kr/tech/38607)
-- `2026.12.01` [Google Cloud–Azure 전용 연결, 멀티클라우드 네트워크의 판을 바꿀까? (1Gbps·비용·제약 총정리)](https://blog.ai.dmomo.co.kr/tech/38547)
-- `2026.11.30` [레이더스, 클리블랜드 원정서 역전 승리…브라운스 후반 공격 붕괴](https://blog.ai.dmomo.co.kr/trend/38517)
 
 ### AI Blog in English
 
+- `2026.12.05` [John Bolton Sentenced to Six Months in Prison: The Shocking Fallout of Sending Classified Information to His Family](https://ai.trend.dmomo.co.kr/2026/12/john-bolton-sentenced-to-six-months-in.html)
 - `2026.12.04` [How Did DEWA Transform 21 Public Services with Agentic AI in Just Five Months?](https://ai.trend.dmomo.co.kr/2026/12/how-did-dewa-transform-21-public.html)
 - `2026.12.03` [What’s the Secret Behind NVIDIA Groq 3 LPX’s 14× Faster Quantum Error-Correction Decoding?](https://ai.trend.dmomo.co.kr/2026/12/whats-secret-behind-nvidia-groq-3-lpxs.html)
 - `2026.12.02` [What Is AWS Greenlight? Security That Stops AI Agents from Taking Dangerous Actions Before They Happen](https://ai.trend.dmomo.co.kr/2026/12/what-is-aws-greenlight-security-that.html)
 - `2026.12.01` [Will Dedicated Google Cloud–Azure Connectivity Change the Multicloud Networking Game? A Complete Guide to 1 Gbps, Costs, and Limitations](https://ai.trend.dmomo.co.kr/2026/11/will-dedicated-google-cloudazure.html)
 - `2026.11.30` [2026 Marriage Trends: Smaller Weddings, More Complex Legal Planning](https://ai.trend.dmomo.co.kr/2026/11/2026-marriage-trends-smaller-weddings.html)
-- `2026.11.30` [Raiders Rally for Road Win in Cleveland as Browns’ Offense Collapses in Second Half](https://ai.trend.dmomo.co.kr/2026/11/raiders-rally-for-road-win-in-cleveland.html)
 
 <!-- BLOG-POSTS:END -->
