@@ -3,7 +3,9 @@
 코드의 문제를 찾는 정적 분석 도구와 웹 백엔드를 개발해 왔습니다.<br>
 다양한 개인 프로젝트를 진행하고 있고, 홈랩에서 서비스 배포와 운영을 자동화합니다.
 
-[![CV](https://img.shields.io/badge/CV-1F2328?style=flat&logo=readdotcv&logoColor=white)](https://resume.dmomo.ai.kr/damho1104/resume) [![포트폴리오 보기](https://img.shields.io/badge/Portfolio-145B49?style=flat&logo=githubpages&logoColor=white)](https://damho1104.github.io/ldh-developer-portfolio/) [![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damho1104/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:damho1104@gmail.com) [![Instagram](https://img.shields.io/badge/Instargram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/damho1104/) [![hits](https://myhits.vercel.app/api/hit/https%3A%2F%2Fmyhits.vercel.app?color=green&label=hits&size=small)](https://myhits.vercel.app)
+[![CV](https://img.shields.io/badge/CV-1F2328?style=flat&logo=readdotcv&logoColor=white)](https://resume.dmomo.ai.kr/damho1104/resume) [![포트폴리오 보기](https://img.shields.io/badge/Portfolio-145B49?style=flat&logo=githubpages&logoColor=white)](https://damho1104.github.io/ldh-developer-portfolio/)
+
+[![LinkedIn](https://img.shields.io/badge/Linkedin-%230077B5.svg?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/damho1104/) [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:damho1104@gmail.com) [![Instagram](https://img.shields.io/badge/Instargram-%23E4405F.svg?style=flat&logo=Instagram&logoColor=white)](https://www.instagram.com/damho1104/) [![hits](https://myhits.vercel.app/api/hit/https%3A%2F%2Fmyhits.vercel.app?color=green&label=hits&size=small)](https://myhits.vercel.app)
 
 ## 프로젝트
 
