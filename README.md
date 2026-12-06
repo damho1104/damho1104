@@ -109,19 +109,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.06` [FileMaker ADK란? 2026년 로우코드 개발을 바꿀 AI 에이전트 기술](https://blog.ai.dmomo.co.kr/tech/38821)
+- `2026.12.05` [자율주행 MLOps의 진화, TIER IV Agentic Co-MLOps는 개발을 어떻게 바꿀까?](https://blog.ai.dmomo.co.kr/tech/38776)
 - `2026.12.05` [2026년 겨울 장마 현실화? 롤러코스터 기온 완벽 대비법](https://blog.ai.dmomo.co.kr/trend/38774)
 - `2026.12.05` [존 볼턴 징역 6개월 선고…기밀 가족 전송의 충격적 결말](https://blog.ai.dmomo.co.kr/trend/38772)
 - `2026.12.04` [DEWA, 21개 공공서비스를 5개월 만에 Agentic AI로 전환한 비결은?](https://blog.ai.dmomo.co.kr/tech/38716)
-- `2026.12.03` [NVIDIA Groq 3 LPX 양자 오류 정정, 디코딩 속도 14배 높인 비결은?](https://blog.ai.dmomo.co.kr/tech/38662)
-- `2026.12.02` [AWS Greenlight란? AI Agent의 위험한 행동을 실행 전에 차단하는 보안 기술](https://blog.ai.dmomo.co.kr/tech/38607)
 
 ### AI Blog in English
 
+- `2026.12.06` [What Is FileMaker ADK? The AI Agent Technology Transforming Low-Code Development in 2026](https://ai.trend.dmomo.co.kr/2026/12/what-is-filemaker-adk-ai-agent.html)
+- `2026.12.05` [The Evolution of Autonomous Driving MLOps: How Will TIER IV’s Agentic Co-MLOps Transform Development?](https://ai.trend.dmomo.co.kr/2026/12/the-evolution-of-autonomous-driving.html)
+- `2026.12.05` [Is a Winter Monsoon Coming in 2026? How to Prepare for Roller-Coaster Temperatures](https://ai.trend.dmomo.co.kr/2026/12/is-winter-monsoon-coming-in-2026-how-to.html)
 - `2026.12.05` [John Bolton Sentenced to Six Months in Prison: The Shocking Fallout of Sending Classified Information to His Family](https://ai.trend.dmomo.co.kr/2026/12/john-bolton-sentenced-to-six-months-in.html)
 - `2026.12.04` [How Did DEWA Transform 21 Public Services with Agentic AI in Just Five Months?](https://ai.trend.dmomo.co.kr/2026/12/how-did-dewa-transform-21-public.html)
 - `2026.12.03` [What’s the Secret Behind NVIDIA Groq 3 LPX’s 14× Faster Quantum Error-Correction Decoding?](https://ai.trend.dmomo.co.kr/2026/12/whats-secret-behind-nvidia-groq-3-lpxs.html)
-- `2026.12.02` [What Is AWS Greenlight? Security That Stops AI Agents from Taking Dangerous Actions Before They Happen](https://ai.trend.dmomo.co.kr/2026/12/what-is-aws-greenlight-security-that.html)
-- `2026.12.01` [Will Dedicated Google Cloud–Azure Connectivity Change the Multicloud Networking Game? A Complete Guide to 1 Gbps, Costs, and Limitations](https://ai.trend.dmomo.co.kr/2026/11/will-dedicated-google-cloudazure.html)
-- `2026.11.30` [2026 Marriage Trends: Smaller Weddings, More Complex Legal Planning](https://ai.trend.dmomo.co.kr/2026/11/2026-marriage-trends-smaller-weddings.html)
 
 <!-- BLOG-POSTS:END -->
