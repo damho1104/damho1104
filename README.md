@@ -94,7 +94,7 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ## 블로그
 
-[![Blog](https://img.shields.io/badge/Blog-%23000000.svg?style=flat&logo=Tistory&logoColor=white)](https://dmomo.co.kr/) [![Blog](https://img.shields.io/badge/Blog-%23000000.svg?style=flat&logo=WordPress&logoColor=white)](https://blog.ai.dmomo.co.kr/) · [AI Blog in English ↗](https://ai.trend.dmomo.co.kr/)
+[![Blog](https://img.shields.io/badge/Tistory(Tech)-%23000000.svg?style=flat&logo=Tistory&logoColor=white)](https://dmomo.co.kr/) [![Blog](https://img.shields.io/badge/Wordpress(AI)-%23000000.svg?style=flat&logo=WordPress&logoColor=white)](https://blog.ai.dmomo.co.kr/) [![AI Blog](https://img.shields.io/badge/Blogger(AI)-FF5722.svg?style=flat&logo=blogger&logoColor=white)](https://ai.trend.dmomo.co.kr/)
 
 <!-- BLOG-POSTS:START -->
 
