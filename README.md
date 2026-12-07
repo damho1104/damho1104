@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.07` [2026년 세제개편의 핵심은 법률보다 시행령이다: 조세 신뢰와 예측 가능성의 쟁점](https://blog.ai.dmomo.co.kr/trend/38882)
+- `2026.12.07` [Bills vs Patriots 2026 Week 13, AFC East 판도를 바꾼 승부는 어떻게 흘러갔을까?](https://blog.ai.dmomo.co.kr/trend/38880)
+- `2026.12.06` [Chicago Med 배우 Marlyne Barrett 별세, 48세 나이에 떠난 Maggie Lockwood의 기억](https://blog.ai.dmomo.co.kr/trend/38863)
+- `2026.12.06` [2026년 조세 흐름 총정리: 세율보다 과세 기반이 중요해진 이유](https://blog.ai.dmomo.co.kr/trend/38861)
 - `2026.12.06` [FileMaker ADK란? 2026년 로우코드 개발을 바꿀 AI 에이전트 기술](https://blog.ai.dmomo.co.kr/tech/38821)
-- `2026.12.05` [자율주행 MLOps의 진화, TIER IV Agentic Co-MLOps는 개발을 어떻게 바꿀까?](https://blog.ai.dmomo.co.kr/tech/38776)
-- `2026.12.05` [2026년 겨울 장마 현실화? 롤러코스터 기온 완벽 대비법](https://blog.ai.dmomo.co.kr/trend/38774)
-- `2026.12.05` [존 볼턴 징역 6개월 선고…기밀 가족 전송의 충격적 결말](https://blog.ai.dmomo.co.kr/trend/38772)
-- `2026.12.04` [DEWA, 21개 공공서비스를 5개월 만에 Agentic AI로 전환한 비결은?](https://blog.ai.dmomo.co.kr/tech/38716)
 
 ### AI Blog in English
 
+- `2026.12.07` [Bills vs. Patriots, 2026 Week 13: How Did the Game That Reshaped the AFC East Unfold?](https://ai.trend.dmomo.co.kr/2026/12/bills-vs-patriots-2026-week-13-how-did.html)
+- `2026.12.06` [2026 Tax Trends: Why the Tax Base Matters More Than Tax Rates](https://ai.trend.dmomo.co.kr/2026/12/2026-tax-trends-why-tax-base-matters.html)
+- `2026.12.06` [Chicago Med Star Marlyne Barrett Dies at 48: Remembering Maggie Lockwood](https://ai.trend.dmomo.co.kr/2026/12/chicago-med-star-marlyne-barrett-dies.html)
 - `2026.12.06` [What Is FileMaker ADK? The AI Agent Technology Transforming Low-Code Development in 2026](https://ai.trend.dmomo.co.kr/2026/12/what-is-filemaker-adk-ai-agent.html)
 - `2026.12.05` [The Evolution of Autonomous Driving MLOps: How Will TIER IV’s Agentic Co-MLOps Transform Development?](https://ai.trend.dmomo.co.kr/2026/12/the-evolution-of-autonomous-driving.html)
 - `2026.12.05` [Is a Winter Monsoon Coming in 2026? How to Prepare for Roller-Coaster Temperatures](https://ai.trend.dmomo.co.kr/2026/12/is-winter-monsoon-coming-in-2026-how-to.html)
-- `2026.12.05` [John Bolton Sentenced to Six Months in Prison: The Shocking Fallout of Sending Classified Information to His Family](https://ai.trend.dmomo.co.kr/2026/12/john-bolton-sentenced-to-six-months-in.html)
-- `2026.12.04` [How Did DEWA Transform 21 Public Services with Agentic AI in Just Five Months?](https://ai.trend.dmomo.co.kr/2026/12/how-did-dewa-transform-21-public.html)
-- `2026.12.03` [What’s the Secret Behind NVIDIA Groq 3 LPX’s 14× Faster Quantum Error-Correction Decoding?](https://ai.trend.dmomo.co.kr/2026/12/whats-secret-behind-nvidia-groq-3-lpxs.html)
 
 <!-- BLOG-POSTS:END -->
