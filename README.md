@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.08` [이혜영, 전남편 이상민에게 전한 ‘미안하다’ 한마디의 의미는?](https://blog.ai.dmomo.co.kr/trend/38974)
+- `2026.12.08` [Seahawks, 36-10 완승 이끈 러닝 게임과 수비의 비밀은?](https://blog.ai.dmomo.co.kr/trend/38972)
+- `2026.12.08` [2026년 주목할 MLOps 기술, SkeltyMLOps는 어떻게 인간과 LLM을 연결할까?](https://blog.ai.dmomo.co.kr/tech/38950)
 - `2026.12.08` [밥 아이거 승계 실패 논란, 디즈니 성공 CEO의 두 얼굴은? 2026년 재평가 핵심 정리](https://blog.ai.dmomo.co.kr/trend/38948)
 - `2026.12.08` [한다감 임신 팬티 에피소드부터 아들 광고까지, ‘한다 감’ 화제의 진짜 이유는?](https://blog.ai.dmomo.co.kr/trend/38946)
-- `2026.12.07` [쿠두스 선제골에도 마갈량이스 동점골, 북런던 더비 1-1 무승부의 의미는?](https://blog.ai.dmomo.co.kr/trend/38926)
-- `2026.12.07` [텍사스 vs 스틸러스 2026 Week 13, AFC 와일드카드 승부를 가를 핵심 변수는?](https://blog.ai.dmomo.co.kr/trend/38908)
-- `2026.12.07` [앤스로픽 AI가 찾은 양자 알고리즘, 포스트양자암호는 정말 안전할까?](https://blog.ai.dmomo.co.kr/tech/38884)
 
 ### AI Blog in English
 
+- `2026.12.09` [What Did Lee Hye-young Really Mean by Her Video Message to Ex-Husband Lee Sang-min?](https://ai.trend.dmomo.co.kr/2026/12/what-did-lee-hye-young-really-mean-by.html)
+- `2026.12.08` [What Did Lee Hye-young Mean by Saying “I’m Sorry” to Her Ex-Husband, Lee Sang-min?](https://ai.trend.dmomo.co.kr/2026/12/what-did-lee-hye-young-mean-by-saying.html)
+- `2026.12.08` [What Was the Secret Behind the Seahawks’ 36–10 Blowout? A Powerful Running Game and Stifling Defense](https://ai.trend.dmomo.co.kr/2026/12/what-was-secret-behind-seahawks-3610.html)
+- `2026.12.08` [MLOps Technologies to Watch in 2026: How Does SkeltyMLOps Bridge Humans and LLMs?](https://ai.trend.dmomo.co.kr/2026/12/mlops-technologies-to-watch-in-2026-how.html)
+- `2026.12.08` [Bob Iger’s Failed Succession Plan: The Two Sides of Disney’s Successful CEO, Reassessed in 2026](https://ai.trend.dmomo.co.kr/2026/12/bob-igers-failed-succession-plan-two.html)
 - `2026.12.08` [From the “Pregnancy Underwear” Story to an Ad Featuring Her Son: What’s Really Behind the Buzz About Han Da-gam?](https://ai.trend.dmomo.co.kr/2026/12/from-pregnancy-underwear-story-to-ad.html)
-- `2026.12.07` [Kudus Strikes First, but Magalhães Levels: What Does the 1-1 North London Derby Mean?](https://ai.trend.dmomo.co.kr/2026/12/kudus-strikes-first-but-magalhaes.html)
-- `2026.12.07` [Texans vs. Steelers, 2026 Week 13: What Could Decide the AFC Wild-Card Race?](https://ai.trend.dmomo.co.kr/2026/12/texans-vs-steelers-2026-week-13-what.html)
-- `2026.12.07` [A Quantum Algorithm Discovered by Anthropic AI: Is Post-Quantum Cryptography Really Safe?](https://ai.trend.dmomo.co.kr/2026/12/a-quantum-algorithm-discovered-by.html)
-- `2026.12.07` [Why the 2026 Tax Reform Hinges on Implementing Regulations, Not Laws: Trust and Predictability in Taxation](https://ai.trend.dmomo.co.kr/2026/12/why-2026-tax-reform-hinges-on.html)
-- `2026.12.07` [Bills vs. Patriots, 2026 Week 13: How Did the Game That Reshaped the AFC East Unfold?](https://ai.trend.dmomo.co.kr/2026/12/bills-vs-patriots-2026-week-13-how-did.html)
 
 <!-- BLOG-POSTS:END -->
