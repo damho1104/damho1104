@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.08` [이혜영, 전남편 이상민에게 전한 ‘미안하다’ 한마디의 의미는?](https://blog.ai.dmomo.co.kr/trend/38974)
-- `2026.12.08` [Seahawks, 36-10 완승 이끈 러닝 게임과 수비의 비밀은?](https://blog.ai.dmomo.co.kr/trend/38972)
-- `2026.12.08` [2026년 주목할 MLOps 기술, SkeltyMLOps는 어떻게 인간과 LLM을 연결할까?](https://blog.ai.dmomo.co.kr/tech/38950)
-- `2026.12.08` [밥 아이거 승계 실패 논란, 디즈니 성공 CEO의 두 얼굴은? 2026년 재평가 핵심 정리](https://blog.ai.dmomo.co.kr/trend/38948)
-- `2026.12.08` [한다감 임신 팬티 에피소드부터 아들 광고까지, ‘한다 감’ 화제의 진짜 이유는?](https://blog.ai.dmomo.co.kr/trend/38946)
+- `2026.12.10` [Intel OEP 2026.3, Edge AI의 판을 바꿀 로컬 Agentic AI는 무엇이 다를까?](https://blog.ai.dmomo.co.kr/tech/39085)
+- `2026.12.10` [래미안 원베일리 국평 평당 2억 시대, 초고가 아파트의 진짜 가치는?](https://blog.ai.dmomo.co.kr/trend/39082)
+- `2026.12.10` [Arsenal 2-4 Real Madrid, 전반 6골 난타전 속 Mbappé 멀티골의 의미는?](https://blog.ai.dmomo.co.kr/trend/39081)
+- `2026.12.09` [RM은 BTS 리더와 리눅스 명령어, 교육기술 기업까지, 문맥에 따라 완전히 다른 의미를 가진 키워드 정리](https://blog.ai.dmomo.co.kr/trend/39058)
+- `2026.12.09` [2026년 OTT 시장, 국민 90% 시대의 생존 전략은 무엇일까](https://blog.ai.dmomo.co.kr/trend/39040)
 
 ### AI Blog in English
 
-- `2026.12.09` [What Did Lee Hye-young Really Mean by Her Video Message to Ex-Husband Lee Sang-min?](https://ai.trend.dmomo.co.kr/2026/12/what-did-lee-hye-young-really-mean-by.html)
-- `2026.12.08` [What Did Lee Hye-young Mean by Saying “I’m Sorry” to Her Ex-Husband, Lee Sang-min?](https://ai.trend.dmomo.co.kr/2026/12/what-did-lee-hye-young-mean-by-saying.html)
-- `2026.12.08` [What Was the Secret Behind the Seahawks’ 36–10 Blowout? A Powerful Running Game and Stifling Defense](https://ai.trend.dmomo.co.kr/2026/12/what-was-secret-behind-seahawks-3610.html)
-- `2026.12.08` [MLOps Technologies to Watch in 2026: How Does SkeltyMLOps Bridge Humans and LLMs?](https://ai.trend.dmomo.co.kr/2026/12/mlops-technologies-to-watch-in-2026-how.html)
-- `2026.12.08` [Bob Iger’s Failed Succession Plan: The Two Sides of Disney’s Successful CEO, Reassessed in 2026](https://ai.trend.dmomo.co.kr/2026/12/bob-igers-failed-succession-plan-two.html)
-- `2026.12.08` [From the “Pregnancy Underwear” Story to an Ad Featuring Her Son: What’s Really Behind the Buzz About Han Da-gam?](https://ai.trend.dmomo.co.kr/2026/12/from-pregnancy-underwear-story-to-ad.html)
+- `2026.12.10` [Intel OEP 2026.3: What Makes Local Agentic AI Different—and Could It Change the Game for Edge AI?](https://ai.trend.dmomo.co.kr/2026/12/intel-oep-20263-what-makes-local.html)
+- `2026.12.10` [Raemian One Bailey’s Standard-Sized Apartments Top ₩200 Million per 3.3㎡: What Are Ultra-Luxury Homes Really Worth?](https://ai.trend.dmomo.co.kr/2026/12/raemian-one-baileys-standard-sized.html)
+- `2026.12.10` [Arsenal 2–4 Real Madrid: What Mbappé’s Brace Means in a Six-Goal First-Half Thriller](https://ai.trend.dmomo.co.kr/2026/12/arsenal-24-real-madrid-what-mbappes.html)
+- `2026.12.09` [What Does RM Mean? From BTS’s Leader to a Linux Command and an EdTech Company—A Guide to Its Different Meanings Depending on Context](https://ai.trend.dmomo.co.kr/2026/12/what-does-rm-mean-from-btss-leader-to.html)
+- `2026.12.09` [The 2026 Streaming Market: How Can Platforms Survive When 90% of the Population Is Streaming?](https://ai.trend.dmomo.co.kr/2026/12/the-2026-streaming-market-how-can.html)
+- `2026.12.09` [Wembanyama and the Spurs Are on Fire—Are They One Step From the NBA Cup Final? Can Memphis Rally?](https://ai.trend.dmomo.co.kr/2026/12/wembanyama-and-spurs-are-on-fireare.html)
 
 <!-- BLOG-POSTS:END -->
