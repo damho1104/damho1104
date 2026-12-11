@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.10` [Intel OEP 2026.3, Edge AI의 판을 바꿀 로컬 Agentic AI는 무엇이 다를까?](https://blog.ai.dmomo.co.kr/tech/39085)
-- `2026.12.10` [래미안 원베일리 국평 평당 2억 시대, 초고가 아파트의 진짜 가치는?](https://blog.ai.dmomo.co.kr/trend/39082)
-- `2026.12.10` [Arsenal 2-4 Real Madrid, 전반 6골 난타전 속 Mbappé 멀티골의 의미는?](https://blog.ai.dmomo.co.kr/trend/39081)
-- `2026.12.09` [RM은 BTS 리더와 리눅스 명령어, 교육기술 기업까지, 문맥에 따라 완전히 다른 의미를 가진 키워드 정리](https://blog.ai.dmomo.co.kr/trend/39058)
-- `2026.12.09` [2026년 OTT 시장, 국민 90% 시대의 생존 전략은 무엇일까](https://blog.ai.dmomo.co.kr/trend/39040)
+- `2026.12.11` [돈 맥린의 별세, ‘The Day the Music Died’를 노래한 ‘아메리칸 파이’의 전설](https://blog.ai.dmomo.co.kr/trend/39159)
+- `2026.12.11` [2026년 최신 RAG 연구: Claim 기반 근거 정제가 답변 품질을 높이는 이유](https://blog.ai.dmomo.co.kr/tech/39158)
+- `2026.12.11` [컵라면 트렌드 2026, 먹방부터 용기 재활용까지 한눈에 보기](https://blog.ai.dmomo.co.kr/trend/39156)
+- `2026.12.10` [멜 브룩스 100세 복귀, 《Spaceballs: The New One》 속편 기대는?](https://blog.ai.dmomo.co.kr/trend/39133)
+- `2026.12.10` [전기차 배터리 열폭주부터 지하주차장 화재 대응까지, 차량 화재 안전 가이드](https://blog.ai.dmomo.co.kr/trend/39131)
 
 ### AI Blog in English
 
-- `2026.12.10` [Intel OEP 2026.3: What Makes Local Agentic AI Different—and Could It Change the Game for Edge AI?](https://ai.trend.dmomo.co.kr/2026/12/intel-oep-20263-what-makes-local.html)
-- `2026.12.10` [Raemian One Bailey’s Standard-Sized Apartments Top ₩200 Million per 3.3㎡: What Are Ultra-Luxury Homes Really Worth?](https://ai.trend.dmomo.co.kr/2026/12/raemian-one-baileys-standard-sized.html)
-- `2026.12.10` [Arsenal 2–4 Real Madrid: What Mbappé’s Brace Means in a Six-Goal First-Half Thriller](https://ai.trend.dmomo.co.kr/2026/12/arsenal-24-real-madrid-what-mbappes.html)
-- `2026.12.09` [What Does RM Mean? From BTS’s Leader to a Linux Command and an EdTech Company—A Guide to Its Different Meanings Depending on Context](https://ai.trend.dmomo.co.kr/2026/12/what-does-rm-mean-from-btss-leader-to.html)
-- `2026.12.09` [The 2026 Streaming Market: How Can Platforms Survive When 90% of the Population Is Streaming?](https://ai.trend.dmomo.co.kr/2026/12/the-2026-streaming-market-how-can.html)
-- `2026.12.09` [Wembanyama and the Spurs Are on Fire—Are They One Step From the NBA Cup Final? Can Memphis Rally?](https://ai.trend.dmomo.co.kr/2026/12/wembanyama-and-spurs-are-on-fireare.html)
+- `2026.12.11` [The Latest RAG Research of 2026: Why Claim-Based Evidence Refinement Improves Answer Quality](https://ai.trend.dmomo.co.kr/2026/12/the-latest-rag-research-of-2026-why.html)
+- `2026.12.11` [Don McLean’s Passing: The “American Pie” Legend Who Sang of “The Day the Music Died”](https://ai.trend.dmomo.co.kr/2026/12/don-mcleans-passing-american-pie-legend.html)
+- `2026.12.11` [Cup Noodle Trends in 2026: From Mukbang Videos to Cup Recycling](https://ai.trend.dmomo.co.kr/2026/12/cup-noodle-trends-in-2026-from-mukbang.html)
+- `2026.12.10` [Mel Brooks Returns at 100: What Can We Expect from the \*Spaceballs: The New One\* Sequel?](https://ai.trend.dmomo.co.kr/2026/12/mel-brooks-returns-at-100-what-can-we.html)
+- `2026.12.10` [From EV Battery Thermal Runaway to Underground Parking Garage Fires: A Vehicle Fire Safety Guide](https://ai.trend.dmomo.co.kr/2026/12/from-ev-battery-thermal-runaway-to.html)
+- `2026.12.10` [Jang Shin-young’s Son Jung-an: Kang Jung-an or Wi Jung-an? The Acceptance Letter Name Controversy, Explained](https://ai.trend.dmomo.co.kr/2026/12/jang-shin-youngs-son-jung-kang-jung-or.html)
 
 <!-- BLOG-POSTS:END -->
