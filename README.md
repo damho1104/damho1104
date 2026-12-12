@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.11` [돈 맥린의 별세, ‘The Day the Music Died’를 노래한 ‘아메리칸 파이’의 전설](https://blog.ai.dmomo.co.kr/trend/39159)
-- `2026.12.11` [2026년 최신 RAG 연구: Claim 기반 근거 정제가 답변 품질을 높이는 이유](https://blog.ai.dmomo.co.kr/tech/39158)
-- `2026.12.11` [컵라면 트렌드 2026, 먹방부터 용기 재활용까지 한눈에 보기](https://blog.ai.dmomo.co.kr/trend/39156)
-- `2026.12.10` [멜 브룩스 100세 복귀, 《Spaceballs: The New One》 속편 기대는?](https://blog.ai.dmomo.co.kr/trend/39133)
-- `2026.12.10` [전기차 배터리 열폭주부터 지하주차장 화재 대응까지, 차량 화재 안전 가이드](https://blog.ai.dmomo.co.kr/trend/39131)
+- `2026.12.12` [Huawei Cloud AgentArts란? 2026년 로우코드가 AI 에이전트를 만드는 방식](https://blog.ai.dmomo.co.kr/tech/39229)
+- `2026.12.12` [인형을 끌어안던 원숭이 Punch의 죽음, 세계가 주목한 이유는?](https://blog.ai.dmomo.co.kr/trend/39227)
+- `2026.12.12` [혜리 AAA 2026 태도 논란 사과부터 스파이 드라마 변신까지 지금 주목할 이유](https://blog.ai.dmomo.co.kr/trend/39225)
+- `2026.12.11` [기안84 예능 속 인간미에서 미술 작가와 후배 지원자로, 멀티 크리에이터의 진화 과정](https://blog.ai.dmomo.co.kr/trend/39187)
+- `2026.12.11` [바이킹스 10-6 승리, 수비로 뒤집은 패트리어츠전 낮은 득점 혈투 분석](https://blog.ai.dmomo.co.kr/trend/39185)
 
 ### AI Blog in English
 
+- `2026.12.12` [What Is Huawei Cloud AgentArts? How Low-Code Is Making AI Agents in 2026](https://ai.trend.dmomo.co.kr/2026/12/what-is-huawei-cloud-agentarts-how-low.html)
+- `2026.12.12` [Why the World Is Paying Attention to Punch the Monkey’s Death After He Clung to a Stuffed Toyablytyped](https://ai.trend.dmomo.co.kr/2026/12/why-world-is-paying-attention-to-punch.html)
+- `2026.12.12` [Why Hyeri Is Worth Watching Now: From Her Apology for the AAA 2026 Attitude Controversy to Her Transformation in a Spy Drama](https://ai.trend.dmomo.co.kr/2026/12/why-hyeri-is-worth-watching-now-from.html)
+- `2026.12.11` [From Kian84’s Warm, Human Side on Variety Shows to Visual Artist and Mentor: The Evolution of a Multitalented Creator](https://ai.trend.dmomo.co.kr/2026/12/from-kian84s-warm-human-side-on-variety.html)
+- `2026.12.11` [Vikings’ 10–6 Win: How Defense Turned the Tide in a Low-Scoring Battle Against the Patriots](https://ai.trend.dmomo.co.kr/2026/12/vikings-106-win-how-defense-turned-tide.html)
 - `2026.12.11` [The Latest RAG Research of 2026: Why Claim-Based Evidence Refinement Improves Answer Quality](https://ai.trend.dmomo.co.kr/2026/12/the-latest-rag-research-of-2026-why.html)
-- `2026.12.11` [Don McLean’s Passing: The “American Pie” Legend Who Sang of “The Day the Music Died”](https://ai.trend.dmomo.co.kr/2026/12/don-mcleans-passing-american-pie-legend.html)
-- `2026.12.11` [Cup Noodle Trends in 2026: From Mukbang Videos to Cup Recycling](https://ai.trend.dmomo.co.kr/2026/12/cup-noodle-trends-in-2026-from-mukbang.html)
-- `2026.12.10` [Mel Brooks Returns at 100: What Can We Expect from the \*Spaceballs: The New One\* Sequel?](https://ai.trend.dmomo.co.kr/2026/12/mel-brooks-returns-at-100-what-can-we.html)
-- `2026.12.10` [From EV Battery Thermal Runaway to Underground Parking Garage Fires: A Vehicle Fire Safety Guide](https://ai.trend.dmomo.co.kr/2026/12/from-ev-battery-thermal-runaway-to.html)
-- `2026.12.10` [Jang Shin-young’s Son Jung-an: Kang Jung-an or Wi Jung-an? The Acceptance Letter Name Controversy, Explained](https://ai.trend.dmomo.co.kr/2026/12/jang-shin-youngs-son-jung-kang-jung-or.html)
 
 <!-- BLOG-POSTS:END -->
