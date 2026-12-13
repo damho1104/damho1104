@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.12` [Huawei Cloud AgentArts란? 2026년 로우코드가 AI 에이전트를 만드는 방식](https://blog.ai.dmomo.co.kr/tech/39229)
-- `2026.12.12` [인형을 끌어안던 원숭이 Punch의 죽음, 세계가 주목한 이유는?](https://blog.ai.dmomo.co.kr/trend/39227)
-- `2026.12.12` [혜리 AAA 2026 태도 논란 사과부터 스파이 드라마 변신까지 지금 주목할 이유](https://blog.ai.dmomo.co.kr/trend/39225)
-- `2026.12.11` [기안84 예능 속 인간미에서 미술 작가와 후배 지원자로, 멀티 크리에이터의 진화 과정](https://blog.ai.dmomo.co.kr/trend/39187)
-- `2026.12.11` [바이킹스 10-6 승리, 수비로 뒤집은 패트리어츠전 낮은 득점 혈투 분석](https://blog.ai.dmomo.co.kr/trend/39185)
+- `2026.12.13` [악성 드론 간섭 막는 IoT 빔포밍 기술, 기존 방식보다 SINR 10dB 높인 비결은?](https://blog.ai.dmomo.co.kr/tech/39292)
+- `2026.12.13` [2026년 Army-Navy Game 27–24 승리, 127회 전통의 라이벌전이 남긴 의미는?](https://blog.ai.dmomo.co.kr/trend/39290)
+- `2026.12.13` [김선근 7억 채무, 프리랜서 전향 후 N잡으로 재기하는 현실은?](https://blog.ai.dmomo.co.kr/trend/39288)
+- `2026.12.13` [IT 시스템 관리의 미래는 사라질까? r/sysadmin 468표 토론 핵심 정리](https://blog.ai.dmomo.co.kr/ai/39274)
+- `2026.12.12` [구준엽 근황 서희원 사별 후 14kg 감량 강원래 홍록기 재회 눈물](https://blog.ai.dmomo.co.kr/trend/39265)
 
 ### AI Blog in English
 
-- `2026.12.12` [What Is Huawei Cloud AgentArts? How Low-Code Is Making AI Agents in 2026](https://ai.trend.dmomo.co.kr/2026/12/what-is-huawei-cloud-agentarts-how-low.html)
-- `2026.12.12` [Why the World Is Paying Attention to Punch the Monkey’s Death After He Clung to a Stuffed Toyablytyped](https://ai.trend.dmomo.co.kr/2026/12/why-world-is-paying-attention-to-punch.html)
-- `2026.12.12` [Why Hyeri Is Worth Watching Now: From Her Apology for the AAA 2026 Attitude Controversy to Her Transformation in a Spy Drama](https://ai.trend.dmomo.co.kr/2026/12/why-hyeri-is-worth-watching-now-from.html)
-- `2026.12.11` [From Kian84’s Warm, Human Side on Variety Shows to Visual Artist and Mentor: The Evolution of a Multitalented Creator](https://ai.trend.dmomo.co.kr/2026/12/from-kian84s-warm-human-side-on-variety.html)
-- `2026.12.11` [Vikings’ 10–6 Win: How Defense Turned the Tide in a Low-Scoring Battle Against the Patriots](https://ai.trend.dmomo.co.kr/2026/12/vikings-106-win-how-defense-turned-tide.html)
-- `2026.12.11` [The Latest RAG Research of 2026: Why Claim-Based Evidence Refinement Improves Answer Quality](https://ai.trend.dmomo.co.kr/2026/12/the-latest-rag-research-of-2026-why.html)
+- `2026.12.13` [How Does This IoT Beamforming Technology Block Malicious Drone Interference—and Achieve 10 dB Higher SINR Than Existing Methods?](https://ai.trend.dmomo.co.kr/2026/12/how-does-this-iot-beamforming.html)
+- `2026.12.13` [\*\*2026 Army–Navy Game: What the 27–24 Victory Means for the 127th Edition of This Storied Rivalry\*\*](https://ai.trend.dmomo.co.kr/2026/12/2026-armynavy-game-what-2724-victory.html)
+- `2026.12.13` [Kim Seon-geun’s ₩700 Million Debt: What’s It Really Like to Rebuild His Life With Multiple Side Hustles After Going Freelance?](https://ai.trend.dmomo.co.kr/2026/12/kim-seon-geuns-700-million-debt-whats.html)
+- `2026.12.12` [Koo Jun-yup’s Latest Update: He’s Lost 14kg Since Wife Barbie Hsu’s Death—and Had a Tearful Reunion with Kang Won-rae and Hong Rok-gi.](https://ai.trend.dmomo.co.kr/2026/12/koo-jun-yups-latest-update-hes-lost.html)
+- `2026.12.12` [Celtics Win the NBA Cup: How Their Defense Beat the Spurs | 94–84 Finals Breakdown](https://ai.trend.dmomo.co.kr/2026/12/celtics-win-nba-cup-how-their-defense.html)
+- `2026.12.12` [Dividend Investing in 2026: 3 Things That Matter More Than Yield](https://ai.trend.dmomo.co.kr/2026/12/dividend-investing-in-2026-3-things.html)
 
 <!-- BLOG-POSTS:END -->
