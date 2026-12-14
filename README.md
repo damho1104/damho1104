@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.13` [한화 박상원 FA 재계약 27억, 100홀드 도전의 진짜 의미는?](https://blog.ai.dmomo.co.kr/trend/39334)
+- `2026.12.13` [Cheers’ 바 단골 배우 팀 커닝햄, 80세로 별세… 사망 소식이 뒤늦게 알려진 이유는?](https://blog.ai.dmomo.co.kr/trend/39331)
+- `2026.12.13` [UFC 335 흥행 성적과 2027년 UFC 편성 전략 변화 분석](https://blog.ai.dmomo.co.kr/trend/39313)
+- `2026.12.13` [박현호 딸 혈관종 고백, 은가은 부부 육아 갈등의 진실은?](https://blog.ai.dmomo.co.kr/trend/39310)
 - `2026.12.13` [악성 드론 간섭 막는 IoT 빔포밍 기술, 기존 방식보다 SINR 10dB 높인 비결은?](https://blog.ai.dmomo.co.kr/tech/39292)
-- `2026.12.13` [2026년 Army-Navy Game 27–24 승리, 127회 전통의 라이벌전이 남긴 의미는?](https://blog.ai.dmomo.co.kr/trend/39290)
-- `2026.12.13` [김선근 7억 채무, 프리랜서 전향 후 N잡으로 재기하는 현실은?](https://blog.ai.dmomo.co.kr/trend/39288)
-- `2026.12.13` [IT 시스템 관리의 미래는 사라질까? r/sysadmin 468표 토론 핵심 정리](https://blog.ai.dmomo.co.kr/ai/39274)
-- `2026.12.12` [구준엽 근황 서희원 사별 후 14kg 감량 강원래 홍록기 재회 눈물](https://blog.ai.dmomo.co.kr/trend/39265)
 
 ### AI Blog in English
 
+- `2026.12.13` [Hanwha Re-Signs Park Sang-won for ₩2.7 Billion: What Does His Quest for 100 Holds Really Mean?](https://ai.trend.dmomo.co.kr/2026/12/hanwha-re-signs-park-sang-won-for-27.html)
+- `2026.12.13` [Tim Cunningham, a Familiar Face at the Bar on \*Cheers\*, Dies at 80—Why Was His Death Reported So Late?](https://ai.trend.dmomo.co.kr/2026/12/tim-cunningham-familiar-face-at-bar-on.html)
+- `2026.12.13` [UFC 335’s Success and What It Reveals About UFC’s 2027 Scheduling Strategy](https://ai.trend.dmomo.co.kr/2026/12/ufc-335s-success-and-what-it-reveals.html)
+- `2026.12.13` [Park Hyun-ho Opens Up About His Daughter’s Hemangioma: What’s Really Behind His Parenting Tensions with Eun Ga-eun?](https://ai.trend.dmomo.co.kr/2026/12/park-hyun-ho-opens-up-about-his.html)
 - `2026.12.13` [How Does This IoT Beamforming Technology Block Malicious Drone Interference—and Achieve 10 dB Higher SINR Than Existing Methods?](https://ai.trend.dmomo.co.kr/2026/12/how-does-this-iot-beamforming.html)
 - `2026.12.13` [\*\*2026 Army–Navy Game: What the 27–24 Victory Means for the 127th Edition of This Storied Rivalry\*\*](https://ai.trend.dmomo.co.kr/2026/12/2026-armynavy-game-what-2724-victory.html)
-- `2026.12.13` [Kim Seon-geun’s ₩700 Million Debt: What’s It Really Like to Rebuild His Life With Multiple Side Hustles After Going Freelance?](https://ai.trend.dmomo.co.kr/2026/12/kim-seon-geuns-700-million-debt-whats.html)
-- `2026.12.12` [Koo Jun-yup’s Latest Update: He’s Lost 14kg Since Wife Barbie Hsu’s Death—and Had a Tearful Reunion with Kang Won-rae and Hong Rok-gi.](https://ai.trend.dmomo.co.kr/2026/12/koo-jun-yups-latest-update-hes-lost.html)
-- `2026.12.12` [Celtics Win the NBA Cup: How Their Defense Beat the Spurs | 94–84 Finals Breakdown](https://ai.trend.dmomo.co.kr/2026/12/celtics-win-nba-cup-how-their-defense.html)
-- `2026.12.12` [Dividend Investing in 2026: 3 Things That Matter More Than Yield](https://ai.trend.dmomo.co.kr/2026/12/dividend-investing-in-2026-3-things.html)
 
 <!-- BLOG-POSTS:END -->
