@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.13` [한화 박상원 FA 재계약 27억, 100홀드 도전의 진짜 의미는?](https://blog.ai.dmomo.co.kr/trend/39334)
-- `2026.12.13` [Cheers’ 바 단골 배우 팀 커닝햄, 80세로 별세… 사망 소식이 뒤늦게 알려진 이유는?](https://blog.ai.dmomo.co.kr/trend/39331)
-- `2026.12.13` [UFC 335 흥행 성적과 2027년 UFC 편성 전략 변화 분석](https://blog.ai.dmomo.co.kr/trend/39313)
-- `2026.12.13` [박현호 딸 혈관종 고백, 은가은 부부 육아 갈등의 진실은?](https://blog.ai.dmomo.co.kr/trend/39310)
-- `2026.12.13` [악성 드론 간섭 막는 IoT 빔포밍 기술, 기존 방식보다 SINR 10dB 높인 비결은?](https://blog.ai.dmomo.co.kr/tech/39292)
+- `2026.12.15` [헝거게임 프리퀄 상영관 감소에도 1위 지킨 이유는?](https://blog.ai.dmomo.co.kr/trend/39431)
+- `2026.12.15` [윤택 청와대 자원봉사 행사 참석 논란, 정치적 해석은 과연 정당한가?](https://blog.ai.dmomo.co.kr/trend/39429)
+- `2026.12.14` [윤택 청와대 행사 참석 논란, 봉사는 진영이 없다는 이유는?](https://blog.ai.dmomo.co.kr/trend/39388)
+- `2026.12.14` [Bills 40-37 역전승! Packers 꺾고 AFC 1번 시드 경쟁 불 지핀 이유는?](https://blog.ai.dmomo.co.kr/trend/39386)
+- `2026.12.14` [이강인 크로스 자책골 2-2 무승부, 아틀레티코 4경기 무승의 이유는?](https://blog.ai.dmomo.co.kr/trend/39361)
 
 ### AI Blog in English
 
-- `2026.12.13` [Hanwha Re-Signs Park Sang-won for ₩2.7 Billion: What Does His Quest for 100 Holds Really Mean?](https://ai.trend.dmomo.co.kr/2026/12/hanwha-re-signs-park-sang-won-for-27.html)
-- `2026.12.13` [Tim Cunningham, a Familiar Face at the Bar on \*Cheers\*, Dies at 80—Why Was His Death Reported So Late?](https://ai.trend.dmomo.co.kr/2026/12/tim-cunningham-familiar-face-at-bar-on.html)
-- `2026.12.13` [UFC 335’s Success and What It Reveals About UFC’s 2027 Scheduling Strategy](https://ai.trend.dmomo.co.kr/2026/12/ufc-335s-success-and-what-it-reveals.html)
-- `2026.12.13` [Park Hyun-ho Opens Up About His Daughter’s Hemangioma: What’s Really Behind His Parenting Tensions with Eun Ga-eun?](https://ai.trend.dmomo.co.kr/2026/12/park-hyun-ho-opens-up-about-his.html)
-- `2026.12.13` [How Does This IoT Beamforming Technology Block Malicious Drone Interference—and Achieve 10 dB Higher SINR Than Existing Methods?](https://ai.trend.dmomo.co.kr/2026/12/how-does-this-iot-beamforming.html)
-- `2026.12.13` [\*\*2026 Army–Navy Game: What the 27–24 Victory Means for the 127th Edition of This Storied Rivalry\*\*](https://ai.trend.dmomo.co.kr/2026/12/2026-armynavy-game-what-2724-victory.html)
+- `2026.12.15` [How The Hunger Games Prequel Stayed No. 1 Despite Playing in Fewer Theaters](https://ai.trend.dmomo.co.kr/2026/12/how-hunger-games-prequel-stayed-no-1.html)
+- `2026.12.15` [The Controversy Over Yoon Taek’s Attendance at a Blue House Volunteer Event: Is the Political Interpretation Really Justified?](https://ai.trend.dmomo.co.kr/2026/12/the-controversy-over-yoon-taeks.html)
+- `2026.12.14` [Yoon Taek’s Controversial Appearance at a Blue House Event: Why Volunteering Should Be Above Politics](https://ai.trend.dmomo.co.kr/2026/12/yoon-taeks-controversial-appearance-at.html)
+- `2026.12.14` [Bills Rally Past the Packers 40–37—How the Comeback Ignited the AFC No. 1 Seed Race](https://ai.trend.dmomo.co.kr/2026/12/bills-rally-past-packers-4037how.html)
+- `2026.12.14` [Lee Kang-in’s Cross Forces an Own Goal in 2-2 Draw: Why Are Atlético Winless in Four Straight Matches?](https://ai.trend.dmomo.co.kr/2026/12/lee-kang-ins-cross-forces-own-goal-in-2.html)
+- `2026.12.14` [GPT-6.3 Astra Unveiled: How 24-Hour Autonomous Reasoning Could Reshape the Future of LLMs](https://ai.trend.dmomo.co.kr/2026/12/gpt-63-astra-unveiled-how-24-hour.html)
 
 <!-- BLOG-POSTS:END -->
