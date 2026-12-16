@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.15` [헝거게임 프리퀄 상영관 감소에도 1위 지킨 이유는?](https://blog.ai.dmomo.co.kr/trend/39431)
-- `2026.12.15` [윤택 청와대 자원봉사 행사 참석 논란, 정치적 해석은 과연 정당한가?](https://blog.ai.dmomo.co.kr/trend/39429)
-- `2026.12.14` [윤택 청와대 행사 참석 논란, 봉사는 진영이 없다는 이유는?](https://blog.ai.dmomo.co.kr/trend/39388)
-- `2026.12.14` [Bills 40-37 역전승! Packers 꺾고 AFC 1번 시드 경쟁 불 지핀 이유는?](https://blog.ai.dmomo.co.kr/trend/39386)
-- `2026.12.14` [이강인 크로스 자책골 2-2 무승부, 아틀레티코 4경기 무승의 이유는?](https://blog.ai.dmomo.co.kr/trend/39361)
+- `2026.12.16` [RAG 성능 4.9배 차이, 품질·속도·GPU 메모리를 함께 최적화하는 법](https://blog.ai.dmomo.co.kr/tech/39506)
+- `2026.12.16` [Bucky Irving 은퇴설, 인스타 게시물이 던진 질문은? 핵심 정리](https://blog.ai.dmomo.co.kr/trend/39504)
+- `2026.12.16` [2026 겨울 패딩 트렌드, 롱에서 미드·경량으로 옮겨가는 이유는?](https://blog.ai.dmomo.co.kr/trend/39502)
+- `2026.12.15` [재규어스 27-9 스틸러스 승리, 로런스 부상 변수 속 AFC 우승 경쟁은?](https://blog.ai.dmomo.co.kr/trend/39479)
+- `2026.12.15` [사위 밈 열풍, 장모와 사위의 관계가 콘텐츠가 되는 이유는?](https://blog.ai.dmomo.co.kr/trend/39461)
 
 ### AI Blog in English
 
-- `2026.12.15` [How The Hunger Games Prequel Stayed No. 1 Despite Playing in Fewer Theaters](https://ai.trend.dmomo.co.kr/2026/12/how-hunger-games-prequel-stayed-no-1.html)
-- `2026.12.15` [The Controversy Over Yoon Taek’s Attendance at a Blue House Volunteer Event: Is the Political Interpretation Really Justified?](https://ai.trend.dmomo.co.kr/2026/12/the-controversy-over-yoon-taeks.html)
-- `2026.12.14` [Yoon Taek’s Controversial Appearance at a Blue House Event: Why Volunteering Should Be Above Politics](https://ai.trend.dmomo.co.kr/2026/12/yoon-taeks-controversial-appearance-at.html)
-- `2026.12.14` [Bills Rally Past the Packers 40–37—How the Comeback Ignited the AFC No. 1 Seed Race](https://ai.trend.dmomo.co.kr/2026/12/bills-rally-past-packers-4037how.html)
-- `2026.12.14` [Lee Kang-in’s Cross Forces an Own Goal in 2-2 Draw: Why Are Atlético Winless in Four Straight Matches?](https://ai.trend.dmomo.co.kr/2026/12/lee-kang-ins-cross-forces-own-goal-in-2.html)
-- `2026.12.14` [GPT-6.3 Astra Unveiled: How 24-Hour Autonomous Reasoning Could Reshape the Future of LLMs](https://ai.trend.dmomo.co.kr/2026/12/gpt-63-astra-unveiled-how-24-hour.html)
+- `2026.12.16` [RAG Performance Can Vary by 4.9×: How to Optimize Quality, Speed, and GPU Memory Together](https://ai.trend.dmomo.co.kr/2026/12/rag-performance-can-vary-by-49-how-to.html)
+- `2026.12.16` [Bucky Irving Retirement Rumors: What His Instagram Post Has Fans Asking — Key Takeaways](https://ai.trend.dmomo.co.kr/2026/12/bucky-irving-retirement-rumors-what-his.html)
+- `2026.12.16` [2026 Winter Puffer Trends: Why the Shift from Long Coats to Mid-Length and Lightweight Styles?](https://ai.trend.dmomo.co.kr/2026/12/2026-winter-puffer-trends-why-shift.html)
+- `2026.12.15` [Jaguars Beat Steelers 27–9: How Will Lawrence’s Injury Shake Up the AFC Race?](https://ai.trend.dmomo.co.kr/2026/12/jaguars-beat-steelers-279-how-will.html)
+- `2026.12.15` [The Son-in-Law Meme Craze: Why Are Mother-in-Law and Son-in-Law Relationships Becoming Online Content?](https://ai.trend.dmomo.co.kr/2026/12/the-son-in-law-meme-craze-why-are.html)
+- `2026.12.15` [The Real Reason Behind the Steelers’ Road Woes—and the Warning Signs Their Loss to the Jaguars Revealed](https://ai.trend.dmomo.co.kr/2026/12/the-real-reason-behind-steelers-road.html)
 
 <!-- BLOG-POSTS:END -->
