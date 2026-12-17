@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.16` [어벤져스 둠스데이 닥터 둠은 왜 타노스보다 위험한가? 멀티버스 선택의 무게](https://blog.ai.dmomo.co.kr/trend/39548)
+- `2026.12.16` [어벤져스 둠스데이, 닥터 둠 귀환이 던지는 세계 구원의 질문](https://blog.ai.dmomo.co.kr/trend/39530)
 - `2026.12.16` [RAG 성능 4.9배 차이, 품질·속도·GPU 메모리를 함께 최적화하는 법](https://blog.ai.dmomo.co.kr/tech/39506)
 - `2026.12.16` [Bucky Irving 은퇴설, 인스타 게시물이 던진 질문은? 핵심 정리](https://blog.ai.dmomo.co.kr/trend/39504)
 - `2026.12.16` [2026 겨울 패딩 트렌드, 롱에서 미드·경량으로 옮겨가는 이유는?](https://blog.ai.dmomo.co.kr/trend/39502)
-- `2026.12.15` [재규어스 27-9 스틸러스 승리, 로런스 부상 변수 속 AFC 우승 경쟁은?](https://blog.ai.dmomo.co.kr/trend/39479)
-- `2026.12.15` [사위 밈 열풍, 장모와 사위의 관계가 콘텐츠가 되는 이유는?](https://blog.ai.dmomo.co.kr/trend/39461)
 
 ### AI Blog in English
 
+- `2026.12.16` [Avengers: Doomsday — Why Is Doctor Doom More Dangerous Than Thanos? The Weight of Choosing the Multiverse](https://ai.trend.dmomo.co.kr/2026/12/avengers-doomsday-why-is-doctor-doom.html)
+- `2026.12.16` [Avengers: Doomsday—Doctor Doom’s Return Raises the Question: Can the World Be Saved?](https://ai.trend.dmomo.co.kr/2026/12/avengers-doomsdaydoctor-dooms-return.html)
 - `2026.12.16` [RAG Performance Can Vary by 4.9×: How to Optimize Quality, Speed, and GPU Memory Together](https://ai.trend.dmomo.co.kr/2026/12/rag-performance-can-vary-by-49-how-to.html)
 - `2026.12.16` [Bucky Irving Retirement Rumors: What His Instagram Post Has Fans Asking — Key Takeaways](https://ai.trend.dmomo.co.kr/2026/12/bucky-irving-retirement-rumors-what-his.html)
 - `2026.12.16` [2026 Winter Puffer Trends: Why the Shift from Long Coats to Mid-Length and Lightweight Styles?](https://ai.trend.dmomo.co.kr/2026/12/2026-winter-puffer-trends-why-shift.html)
 - `2026.12.15` [Jaguars Beat Steelers 27–9: How Will Lawrence’s Injury Shake Up the AFC Race?](https://ai.trend.dmomo.co.kr/2026/12/jaguars-beat-steelers-279-how-will.html)
-- `2026.12.15` [The Son-in-Law Meme Craze: Why Are Mother-in-Law and Son-in-Law Relationships Becoming Online Content?](https://ai.trend.dmomo.co.kr/2026/12/the-son-in-law-meme-craze-why-are.html)
-- `2026.12.15` [The Real Reason Behind the Steelers’ Road Woes—and the Warning Signs Their Loss to the Jaguars Revealed](https://ai.trend.dmomo.co.kr/2026/12/the-real-reason-behind-steelers-road.html)
 
 <!-- BLOG-POSTS:END -->
