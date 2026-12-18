@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.16` [어벤져스 둠스데이 닥터 둠은 왜 타노스보다 위험한가? 멀티버스 선택의 무게](https://blog.ai.dmomo.co.kr/trend/39548)
-- `2026.12.16` [어벤져스 둠스데이, 닥터 둠 귀환이 던지는 세계 구원의 질문](https://blog.ai.dmomo.co.kr/trend/39530)
-- `2026.12.16` [RAG 성능 4.9배 차이, 품질·속도·GPU 메모리를 함께 최적화하는 법](https://blog.ai.dmomo.co.kr/tech/39506)
-- `2026.12.16` [Bucky Irving 은퇴설, 인스타 게시물이 던진 질문은? 핵심 정리](https://blog.ai.dmomo.co.kr/trend/39504)
-- `2026.12.16` [2026 겨울 패딩 트렌드, 롱에서 미드·경량으로 옮겨가는 이유는?](https://blog.ai.dmomo.co.kr/trend/39502)
+- `2026.12.18` [전청조 사건 재조명, 신뢰를 악용한 사기의 구조를 파헤치다](https://blog.ai.dmomo.co.kr/trend/39641)
+- `2026.12.18` [레알 마드리드, 아빌라 3-1 격파하고 코파 델 레이 16강 진출](https://blog.ai.dmomo.co.kr/trend/39640)
+- `2026.12.17` [2026년 부부 관계 트렌드, 각방부터 맞벌이·주말부부까지 한눈에 정리](https://blog.ai.dmomo.co.kr/trend/39617)
+- `2026.12.17` [레이커스 vs 팀버울브스, 돈치치 변수가 승부를 가른다](https://blog.ai.dmomo.co.kr/trend/39599)
+- `2026.12.17` [AI가 로봇·센서를 직접 움직인다? 2026년 주목할 표준 MHS의 정체](https://blog.ai.dmomo.co.kr/tech/39575)
 
 ### AI Blog in English
 
+- `2026.12.17` [2026 Trends in Married Life: From Separate Bedrooms to Dual-Income Households and Weekend Couples](https://ai.trend.dmomo.co.kr/2026/12/2026-trends-in-married-life-from.html)
+- `2026.12.17` [Lakers vs. Timberwolves: Luka Dončić Could Be the Difference-Maker](https://ai.trend.dmomo.co.kr/2026/12/lakers-vs-timberwolves-luka-doncic.html)
+- `2026.12.17` [AI That Directly Controls Robots and Sensors? Meet MHS, the Standard to Watch in 2026](https://ai.trend.dmomo.co.kr/2026/12/ai-that-directly-controls-robots-and.html)
+- `2026.12.17` [Eamonn Holmes’s Death: The Story Behind the Belfast Funeral and HMRC Tax Dispute](https://ai.trend.dmomo.co.kr/2026/12/eamonn-holmess-death-story-behind.html)
+- `2026.12.17` [A New Side of Korea’s Beloved Grandma: Kim Young-ok on YouTube and Stories from the Set](https://ai.trend.dmomo.co.kr/2026/12/a-new-side-of-koreas-beloved-grandma.html)
 - `2026.12.16` [Avengers: Doomsday — Why Is Doctor Doom More Dangerous Than Thanos? The Weight of Choosing the Multiverse](https://ai.trend.dmomo.co.kr/2026/12/avengers-doomsday-why-is-doctor-doom.html)
-- `2026.12.16` [Avengers: Doomsday—Doctor Doom’s Return Raises the Question: Can the World Be Saved?](https://ai.trend.dmomo.co.kr/2026/12/avengers-doomsdaydoctor-dooms-return.html)
-- `2026.12.16` [RAG Performance Can Vary by 4.9×: How to Optimize Quality, Speed, and GPU Memory Together](https://ai.trend.dmomo.co.kr/2026/12/rag-performance-can-vary-by-49-how-to.html)
-- `2026.12.16` [Bucky Irving Retirement Rumors: What His Instagram Post Has Fans Asking — Key Takeaways](https://ai.trend.dmomo.co.kr/2026/12/bucky-irving-retirement-rumors-what-his.html)
-- `2026.12.16` [2026 Winter Puffer Trends: Why the Shift from Long Coats to Mid-Length and Lightweight Styles?](https://ai.trend.dmomo.co.kr/2026/12/2026-winter-puffer-trends-why-shift.html)
-- `2026.12.15` [Jaguars Beat Steelers 27–9: How Will Lawrence’s Injury Shake Up the AFC Race?](https://ai.trend.dmomo.co.kr/2026/12/jaguars-beat-steelers-279-how-will.html)
 
 <!-- BLOG-POSTS:END -->
