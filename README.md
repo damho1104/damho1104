@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.18` [76ers 4연패 탈출, Maxey 클러치 3점이 승부를 갈랐다](https://blog.ai.dmomo.co.kr/trend/39689)
+- `2026.12.18` [2030이 분리수거를 대행하는 이유, 편리미엄 시대의 재활용 현실](https://blog.ai.dmomo.co.kr/trend/39687)
+- `2026.12.18` [49ers 13승 1패 질주, Purdy 맹활약과 Super Bowl 가능성 분석](https://blog.ai.dmomo.co.kr/trend/39668)
+- `2026.12.18` [IoT 보안의 새 해법, Digital Twin·Federated Learning 결합으로 위협 탐지 정확도 94% 달성할까?](https://blog.ai.dmomo.co.kr/tech/39644)
 - `2026.12.18` [전청조 사건 재조명, 신뢰를 악용한 사기의 구조를 파헤치다](https://blog.ai.dmomo.co.kr/trend/39641)
-- `2026.12.18` [레알 마드리드, 아빌라 3-1 격파하고 코파 델 레이 16강 진출](https://blog.ai.dmomo.co.kr/trend/39640)
-- `2026.12.17` [2026년 부부 관계 트렌드, 각방부터 맞벌이·주말부부까지 한눈에 정리](https://blog.ai.dmomo.co.kr/trend/39617)
-- `2026.12.17` [레이커스 vs 팀버울브스, 돈치치 변수가 승부를 가른다](https://blog.ai.dmomo.co.kr/trend/39599)
-- `2026.12.17` [AI가 로봇·센서를 직접 움직인다? 2026년 주목할 표준 MHS의 정체](https://blog.ai.dmomo.co.kr/tech/39575)
 
 ### AI Blog in English
 
-- `2026.12.17` [2026 Trends in Married Life: From Separate Bedrooms to Dual-Income Households and Weekend Couples](https://ai.trend.dmomo.co.kr/2026/12/2026-trends-in-married-life-from.html)
-- `2026.12.17` [Lakers vs. Timberwolves: Luka Dončić Could Be the Difference-Maker](https://ai.trend.dmomo.co.kr/2026/12/lakers-vs-timberwolves-luka-doncic.html)
-- `2026.12.17` [AI That Directly Controls Robots and Sensors? Meet MHS, the Standard to Watch in 2026](https://ai.trend.dmomo.co.kr/2026/12/ai-that-directly-controls-robots-and.html)
-- `2026.12.17` [Eamonn Holmes’s Death: The Story Behind the Belfast Funeral and HMRC Tax Dispute](https://ai.trend.dmomo.co.kr/2026/12/eamonn-holmess-death-story-behind.html)
-- `2026.12.17` [A New Side of Korea’s Beloved Grandma: Kim Young-ok on YouTube and Stories from the Set](https://ai.trend.dmomo.co.kr/2026/12/a-new-side-of-koreas-beloved-grandma.html)
-- `2026.12.16` [Avengers: Doomsday — Why Is Doctor Doom More Dangerous Than Thanos? The Weight of Choosing the Multiverse](https://ai.trend.dmomo.co.kr/2026/12/avengers-doomsday-why-is-doctor-doom.html)
+- `2026.12.18` [Why Young Adults Are Outsourcing Their Recycling: The Reality of Recycling in the Age of Convenience-Premium](https://ai.trend.dmomo.co.kr/2026/12/why-young-adults-are-outsourcing-their.html)
+- `2026.12.18` [76ers Snap Four-Game Losing Streak as Maxey’s Clutch Three Seals the Win](https://ai.trend.dmomo.co.kr/2026/12/76ers-snap-four-game-losing-streak-as.html)
+- `2026.12.18` [The 49ers’ 13–1 Surge: Purdy’s Stellar Play and Their Super Bowl Chances](https://ai.trend.dmomo.co.kr/2026/12/the-49ers-131-surge-purdys-stellar-play.html)
+- `2026.12.18` [A New Approach to IoT Security: Can Digital Twins and Federated Learning Achieve 94% Threat Detection Accuracy?](https://ai.trend.dmomo.co.kr/2026/12/a-new-approach-to-iot-security-can.html)
+- `2026.12.18` [Revisiting the Jeon Cheong-jo Scandal: How Trust Was Weaponized in a Fraud Scheme](https://ai.trend.dmomo.co.kr/2026/12/revisiting-jeon-cheong-jo-scandal-how.html)
+- `2026.12.18` [Real Madrid Beat Ávila 3-1 to Advance to Copa del Rey Round of 16](https://ai.trend.dmomo.co.kr/2026/12/real-madrid-beat-avila-3-1-to-advance.html)
 
 <!-- BLOG-POSTS:END -->
