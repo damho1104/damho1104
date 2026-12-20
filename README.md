@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.18` [76ers 4연패 탈출, Maxey 클러치 3점이 승부를 갈랐다](https://blog.ai.dmomo.co.kr/trend/39689)
-- `2026.12.18` [2030이 분리수거를 대행하는 이유, 편리미엄 시대의 재활용 현실](https://blog.ai.dmomo.co.kr/trend/39687)
-- `2026.12.18` [49ers 13승 1패 질주, Purdy 맹활약과 Super Bowl 가능성 분석](https://blog.ai.dmomo.co.kr/trend/39668)
-- `2026.12.18` [IoT 보안의 새 해법, Digital Twin·Federated Learning 결합으로 위협 탐지 정확도 94% 달성할까?](https://blog.ai.dmomo.co.kr/tech/39644)
-- `2026.12.18` [전청조 사건 재조명, 신뢰를 악용한 사기의 구조를 파헤치다](https://blog.ai.dmomo.co.kr/trend/39641)
+- `2026.12.20` [AI 코드 병합 확산이 낳은 개발 품질 위기와 실천 해법은?](https://blog.ai.dmomo.co.kr/ai/39758)
+- `2026.12.19` [안재현 예능 변신, 눈물왕자에서 공감형 스타로 진화한 이유는?](https://blog.ai.dmomo.co.kr/trend/39737)
+- `2026.12.19` [BYU, 디펜딩 챔피언 Indiana 꺾고 첫 CFP 승리 달성](https://blog.ai.dmomo.co.kr/trend/39735)
+- `2026.12.19` [양자컴퓨터 네트워크의 돌파구? 광기계적 결정이 광에너지 3,000배 견딘 이유](https://blog.ai.dmomo.co.kr/tech/39716)
+- `2026.12.19` [2027년 종이팩 분리배출 의무화, 분리수거 제대로 하는 법은?](https://blog.ai.dmomo.co.kr/trend/39714)
 
 ### AI Blog in English
 
+- `2026.12.19` [Ahn Jae-hyun’s Variety Show Makeover: How the “Prince of Tears” Became a Star Everyone Can Relate To](https://ai.trend.dmomo.co.kr/2026/12/ahn-jae-hyuns-variety-show-makeover-how.html)
+- `2026.12.19` [BYU Takes Down Defending Champion Indiana for Its First-Ever CFP Win](https://ai.trend.dmomo.co.kr/2026/12/byu-takes-down-defending-champion.html)
+- `2026.12.19` [A Breakthrough for Quantum Computer Networks? How an Optomechanical Crystal Withstood 3,000 Times More Optical Energy Than Expected](https://ai.trend.dmomo.co.kr/2026/12/a-breakthrough-for-quantum-computer.html)
+- `2026.12.19` [Mandatory Carton Recycling Starts in 2027: How to Sort Your Cartons Properly](https://ai.trend.dmomo.co.kr/2026/12/mandatory-carton-recycling-starts-in.html)
+- `2026.12.19` [Alabama Tops Cincinnati 37-27 Behind Keelon Russell’s 263 Yards and 4 TDs](https://ai.trend.dmomo.co.kr/2026/12/alabama-tops-cincinnati-37-27-behind.html)
 - `2026.12.18` [Why Young Adults Are Outsourcing Their Recycling: The Reality of Recycling in the Age of Convenience-Premium](https://ai.trend.dmomo.co.kr/2026/12/why-young-adults-are-outsourcing-their.html)
-- `2026.12.18` [76ers Snap Four-Game Losing Streak as Maxey’s Clutch Three Seals the Win](https://ai.trend.dmomo.co.kr/2026/12/76ers-snap-four-game-losing-streak-as.html)
-- `2026.12.18` [The 49ers’ 13–1 Surge: Purdy’s Stellar Play and Their Super Bowl Chances](https://ai.trend.dmomo.co.kr/2026/12/the-49ers-131-surge-purdys-stellar-play.html)
-- `2026.12.18` [A New Approach to IoT Security: Can Digital Twins and Federated Learning Achieve 94% Threat Detection Accuracy?](https://ai.trend.dmomo.co.kr/2026/12/a-new-approach-to-iot-security-can.html)
-- `2026.12.18` [Revisiting the Jeon Cheong-jo Scandal: How Trust Was Weaponized in a Fraud Scheme](https://ai.trend.dmomo.co.kr/2026/12/revisiting-jeon-cheong-jo-scandal-how.html)
-- `2026.12.18` [Real Madrid Beat Ávila 3-1 to Advance to Copa del Rey Round of 16](https://ai.trend.dmomo.co.kr/2026/12/real-madrid-beat-avila-3-1-to-advance.html)
 
 <!-- BLOG-POSTS:END -->
