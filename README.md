@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.20` [2026 CFP 1라운드 Texas Tech vs Miami 경기, 승부를 가른 3가지 포인트는?](https://blog.ai.dmomo.co.kr/trend/39791)
+- `2026.12.20` [WebMCP란? AI 에이전트가 웹사이트 기능을 직접 호출하는 브라우저 API의 가능성과 한계](https://blog.ai.dmomo.co.kr/tech/39773)
+- `2026.12.20` [2026 NFL 15주차 시애틀 대 필라델피아, 시즌 판도를 가를 한 판은?](https://blog.ai.dmomo.co.kr/trend/39771)
+- `2026.12.20` [이정재 피부 고백 뒤 스킨케어 사업 진출, 진정성인가 마케팅인가](https://blog.ai.dmomo.co.kr/trend/39769)
 - `2026.12.20` [AI 코드 병합 확산이 낳은 개발 품질 위기와 실천 해법은?](https://blog.ai.dmomo.co.kr/ai/39758)
-- `2026.12.19` [안재현 예능 변신, 눈물왕자에서 공감형 스타로 진화한 이유는?](https://blog.ai.dmomo.co.kr/trend/39737)
-- `2026.12.19` [BYU, 디펜딩 챔피언 Indiana 꺾고 첫 CFP 승리 달성](https://blog.ai.dmomo.co.kr/trend/39735)
-- `2026.12.19` [양자컴퓨터 네트워크의 돌파구? 광기계적 결정이 광에너지 3,000배 견딘 이유](https://blog.ai.dmomo.co.kr/tech/39716)
-- `2026.12.19` [2027년 종이팩 분리배출 의무화, 분리수거 제대로 하는 법은?](https://blog.ai.dmomo.co.kr/trend/39714)
 
 ### AI Blog in English
 
+- `2026.12.20` [2026 CFP First-Round Showdown: Texas Tech vs. Miami — 3 Factors That Decided the Game](https://ai.trend.dmomo.co.kr/2026/12/2026-cfp-first-round-showdown-texas.html)
+- `2026.12.20` [What Is WebMCP? The Promise and Limits of a Browser API That Lets AI Agents Call Website Functions Directly](https://ai.trend.dmomo.co.kr/2026/12/what-is-webmcp-promise-and-limits-of.html)
+- `2026.12.20` [2026 NFL Week 15: Seattle vs. Philadelphia — Could This Game Decide the Season?](https://ai.trend.dmomo.co.kr/2026/12/2026-nfl-week-15-seattle-vs.html)
+- `2026.12.20` [Lee Jung-jae’s Skincare Venture After His Candid Skin Confession: Genuine Move or Marketing?](https://ai.trend.dmomo.co.kr/2026/12/lee-jung-jaes-skincare-venture-after.html)
 - `2026.12.19` [Ahn Jae-hyun’s Variety Show Makeover: How the “Prince of Tears” Became a Star Everyone Can Relate To](https://ai.trend.dmomo.co.kr/2026/12/ahn-jae-hyuns-variety-show-makeover-how.html)
 - `2026.12.19` [BYU Takes Down Defending Champion Indiana for Its First-Ever CFP Win](https://ai.trend.dmomo.co.kr/2026/12/byu-takes-down-defending-champion.html)
-- `2026.12.19` [A Breakthrough for Quantum Computer Networks? How an Optomechanical Crystal Withstood 3,000 Times More Optical Energy Than Expected](https://ai.trend.dmomo.co.kr/2026/12/a-breakthrough-for-quantum-computer.html)
-- `2026.12.19` [Mandatory Carton Recycling Starts in 2027: How to Sort Your Cartons Properly](https://ai.trend.dmomo.co.kr/2026/12/mandatory-carton-recycling-starts-in.html)
-- `2026.12.19` [Alabama Tops Cincinnati 37-27 Behind Keelon Russell’s 263 Yards and 4 TDs](https://ai.trend.dmomo.co.kr/2026/12/alabama-tops-cincinnati-37-27-behind.html)
-- `2026.12.18` [Why Young Adults Are Outsourcing Their Recycling: The Reality of Recycling in the Age of Convenience-Premium](https://ai.trend.dmomo.co.kr/2026/12/why-young-adults-are-outsourcing-their.html)
 
 <!-- BLOG-POSTS:END -->
