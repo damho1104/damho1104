@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.20` [2026 CFP 1라운드 Texas Tech vs Miami 경기, 승부를 가른 3가지 포인트는?](https://blog.ai.dmomo.co.kr/trend/39791)
-- `2026.12.20` [WebMCP란? AI 에이전트가 웹사이트 기능을 직접 호출하는 브라우저 API의 가능성과 한계](https://blog.ai.dmomo.co.kr/tech/39773)
-- `2026.12.20` [2026 NFL 15주차 시애틀 대 필라델피아, 시즌 판도를 가를 한 판은?](https://blog.ai.dmomo.co.kr/trend/39771)
-- `2026.12.20` [이정재 피부 고백 뒤 스킨케어 사업 진출, 진정성인가 마케팅인가](https://blog.ai.dmomo.co.kr/trend/39769)
-- `2026.12.20` [AI 코드 병합 확산이 낳은 개발 품질 위기와 실천 해법은?](https://blog.ai.dmomo.co.kr/ai/39758)
+- `2026.12.22` [28nm CMOS에 큐비트와 제어회로를 한 칩에? 양자컴퓨터 판 바꿀 QSOI 기술의 가능성](https://blog.ai.dmomo.co.kr/tech/39905)
+- `2026.12.22` [프랭키 밸리 별세: ‘Sherry’ 가수가 남긴 미국 팝의 유산은?](https://blog.ai.dmomo.co.kr/trend/39903)
+- `2026.12.22` [장동주 해킹 피해 40억 빚, 건설 현장 막내 잡부로 일하는 이유는?](https://blog.ai.dmomo.co.kr/trend/39901)
+- `2026.12.21` [Ravens vs Steelers 13-13 무승부, 공격 실패가 부른 AFC North 판도 변화는?](https://blog.ai.dmomo.co.kr/trend/39877)
+- `2026.12.21` [2026년 말 민생지원금 전국 동향, 보편 지급과 지역화폐의 모든 것](https://blog.ai.dmomo.co.kr/trend/39876)
 
 ### AI Blog in English
 
-- `2026.12.20` [2026 CFP First-Round Showdown: Texas Tech vs. Miami — 3 Factors That Decided the Game](https://ai.trend.dmomo.co.kr/2026/12/2026-cfp-first-round-showdown-texas.html)
-- `2026.12.20` [What Is WebMCP? The Promise and Limits of a Browser API That Lets AI Agents Call Website Functions Directly](https://ai.trend.dmomo.co.kr/2026/12/what-is-webmcp-promise-and-limits-of.html)
-- `2026.12.20` [2026 NFL Week 15: Seattle vs. Philadelphia — Could This Game Decide the Season?](https://ai.trend.dmomo.co.kr/2026/12/2026-nfl-week-15-seattle-vs.html)
-- `2026.12.20` [Lee Jung-jae’s Skincare Venture After His Candid Skin Confession: Genuine Move or Marketing?](https://ai.trend.dmomo.co.kr/2026/12/lee-jung-jaes-skincare-venture-after.html)
-- `2026.12.19` [Ahn Jae-hyun’s Variety Show Makeover: How the “Prince of Tears” Became a Star Everyone Can Relate To](https://ai.trend.dmomo.co.kr/2026/12/ahn-jae-hyuns-variety-show-makeover-how.html)
-- `2026.12.19` [BYU Takes Down Defending Champion Indiana for Its First-Ever CFP Win](https://ai.trend.dmomo.co.kr/2026/12/byu-takes-down-defending-champion.html)
+- `2026.12.22` [Qubits and Control Circuits on a Single 28nm CMOS Chip? How QSOI Could Change the Future of Quantum Computing](https://ai.trend.dmomo.co.kr/2026/12/qubits-and-control-circuits-on-single.html)
+- `2026.12.22` [Frankie Valli Dies: The American Pop Legacy of the “Sherry” Singer](https://ai.trend.dmomo.co.kr/2026/12/frankie-valli-dies-american-pop-legacy.html)
+- `2026.12.22` [Why Is Jang Dong-joo Working as a Construction Site Laborer After a Hack Left Him ₩4 Billion in Debt?](https://ai.trend.dmomo.co.kr/2026/12/why-is-jang-dong-joo-working-as.html)
+- `2026.12.21` [2026 Year-End Cost-of-Living Relief: Nationwide Trends, Universal Payments, and Local Currency Explained](https://ai.trend.dmomo.co.kr/2026/12/2026-year-end-cost-of-living-relief.html)
+- `2026.12.21` [Ravens vs. Steelers Ends in a 13–13 Tie: How Offensive Struggles Reshaped the AFC North Race](https://ai.trend.dmomo.co.kr/2026/12/ravens-vs-steelers-ends-in-1313-tie-how.html)
+- `2026.12.21` [The Lee Jin-woo Controversy: What the “96% AI” Figure Doesn’t Tell Us](https://ai.trend.dmomo.co.kr/2026/12/the-lee-jin-woo-controversy-what-96-ai.html)
 
 <!-- BLOG-POSTS:END -->
