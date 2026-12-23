@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.22` [패트리어츠 극적 역전승, 치프스 홈에서 23-20 대이변은 어떻게 가능했나?](https://blog.ai.dmomo.co.kr/trend/39950)
+- `2026.12.22` [에일리 협의 이혼 이후 달라진 음악 행보와 솔직한 소통 전략 분석](https://blog.ai.dmomo.co.kr/trend/39932)
+- `2026.12.22` [Chiefs vs Patriots 경기 분석: 초반 득점 부진과 Mahomes 의존 문제는 해결될까?](https://blog.ai.dmomo.co.kr/trend/39930)
 - `2026.12.22` [28nm CMOS에 큐비트와 제어회로를 한 칩에? 양자컴퓨터 판 바꿀 QSOI 기술의 가능성](https://blog.ai.dmomo.co.kr/tech/39905)
 - `2026.12.22` [프랭키 밸리 별세: ‘Sherry’ 가수가 남긴 미국 팝의 유산은?](https://blog.ai.dmomo.co.kr/trend/39903)
-- `2026.12.22` [장동주 해킹 피해 40억 빚, 건설 현장 막내 잡부로 일하는 이유는?](https://blog.ai.dmomo.co.kr/trend/39901)
-- `2026.12.21` [Ravens vs Steelers 13-13 무승부, 공격 실패가 부른 AFC North 판도 변화는?](https://blog.ai.dmomo.co.kr/trend/39877)
-- `2026.12.21` [2026년 말 민생지원금 전국 동향, 보편 지급과 지역화폐의 모든 것](https://blog.ai.dmomo.co.kr/trend/39876)
 
 ### AI Blog in English
 
+- `2026.12.22` [Patriots Stun the Chiefs at Home in a Dramatic 23–20 Comeback—How Did They Pull Off the Upset?](https://ai.trend.dmomo.co.kr/2026/12/patriots-stun-chiefs-at-home-in.html)
+- `2026.12.22` [How Ailee’s Music and Candid Communication Have Changed Since Her Divorce](https://ai.trend.dmomo.co.kr/2026/12/how-ailees-music-and-candid.html)
+- `2026.12.22` [Chiefs vs. Patriots: Can Kansas City Fix Its Slow Starts and Overreliance on Mahomes?](https://ai.trend.dmomo.co.kr/2026/12/chiefs-vs-patriots-can-kansas-city-fix.html)
 - `2026.12.22` [Qubits and Control Circuits on a Single 28nm CMOS Chip? How QSOI Could Change the Future of Quantum Computing](https://ai.trend.dmomo.co.kr/2026/12/qubits-and-control-circuits-on-single.html)
 - `2026.12.22` [Frankie Valli Dies: The American Pop Legacy of the “Sherry” Singer](https://ai.trend.dmomo.co.kr/2026/12/frankie-valli-dies-american-pop-legacy.html)
 - `2026.12.22` [Why Is Jang Dong-joo Working as a Construction Site Laborer After a Hack Left Him ₩4 Billion in Debt?](https://ai.trend.dmomo.co.kr/2026/12/why-is-jang-dong-joo-working-as.html)
-- `2026.12.21` [2026 Year-End Cost-of-Living Relief: Nationwide Trends, Universal Payments, and Local Currency Explained](https://ai.trend.dmomo.co.kr/2026/12/2026-year-end-cost-of-living-relief.html)
-- `2026.12.21` [Ravens vs. Steelers Ends in a 13–13 Tie: How Offensive Struggles Reshaped the AFC North Race](https://ai.trend.dmomo.co.kr/2026/12/ravens-vs-steelers-ends-in-1313-tie-how.html)
-- `2026.12.21` [The Lee Jin-woo Controversy: What the “96% AI” Figure Doesn’t Tell Us](https://ai.trend.dmomo.co.kr/2026/12/the-lee-jin-woo-controversy-what-96-ai.html)
 
 <!-- BLOG-POSTS:END -->
