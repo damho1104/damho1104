@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.22` [패트리어츠 극적 역전승, 치프스 홈에서 23-20 대이변은 어떻게 가능했나?](https://blog.ai.dmomo.co.kr/trend/39950)
-- `2026.12.22` [에일리 협의 이혼 이후 달라진 음악 행보와 솔직한 소통 전략 분석](https://blog.ai.dmomo.co.kr/trend/39932)
-- `2026.12.22` [Chiefs vs Patriots 경기 분석: 초반 득점 부진과 Mahomes 의존 문제는 해결될까?](https://blog.ai.dmomo.co.kr/trend/39930)
-- `2026.12.22` [28nm CMOS에 큐비트와 제어회로를 한 칩에? 양자컴퓨터 판 바꿀 QSOI 기술의 가능성](https://blog.ai.dmomo.co.kr/tech/39905)
-- `2026.12.22` [프랭키 밸리 별세: ‘Sherry’ 가수가 남긴 미국 팝의 유산은?](https://blog.ai.dmomo.co.kr/trend/39903)
+- `2026.12.23` [2026년 미국 크리스마스, 눈 대신 비가 온다? El Niño가 바꾼 연말 날씨 총정리](https://blog.ai.dmomo.co.kr/trend/40016)
+- `2026.12.23` [헨리 트렌드 총정리: 백진희 예비 남편부터 AI 철학까지 한눈에 보기](https://blog.ai.dmomo.co.kr/trend/40014)
+- `2026.12.23` [클린트 이스트우드 별세 이후 꼭 봐야 할 대표작 10편과 그의 영화 세계 총정리](https://blog.ai.dmomo.co.kr/trend/39995)
+- `2026.12.23` [닌텐도 실사 영화 젤다의 전설, 첫 트레일러 공개와 2027년 개봉 일정 총정리](https://blog.ai.dmomo.co.kr/trend/39974)
+- `2026.12.23` [ICETQC란? AI 예측·강화학습으로 서버리스 콜드스타트와 비용을 줄이는 기술](https://blog.ai.dmomo.co.kr/tech/39972)
 
 ### AI Blog in English
 
-- `2026.12.22` [Patriots Stun the Chiefs at Home in a Dramatic 23–20 Comeback—How Did They Pull Off the Upset?](https://ai.trend.dmomo.co.kr/2026/12/patriots-stun-chiefs-at-home-in.html)
-- `2026.12.22` [How Ailee’s Music and Candid Communication Have Changed Since Her Divorce](https://ai.trend.dmomo.co.kr/2026/12/how-ailees-music-and-candid.html)
-- `2026.12.22` [Chiefs vs. Patriots: Can Kansas City Fix Its Slow Starts and Overreliance on Mahomes?](https://ai.trend.dmomo.co.kr/2026/12/chiefs-vs-patriots-can-kansas-city-fix.html)
-- `2026.12.22` [Qubits and Control Circuits on a Single 28nm CMOS Chip? How QSOI Could Change the Future of Quantum Computing](https://ai.trend.dmomo.co.kr/2026/12/qubits-and-control-circuits-on-single.html)
-- `2026.12.22` [Frankie Valli Dies: The American Pop Legacy of the “Sherry” Singer](https://ai.trend.dmomo.co.kr/2026/12/frankie-valli-dies-american-pop-legacy.html)
-- `2026.12.22` [Why Is Jang Dong-joo Working as a Construction Site Laborer After a Hack Left Him ₩4 Billion in Debt?](https://ai.trend.dmomo.co.kr/2026/12/why-is-jang-dong-joo-working-as.html)
+- `2026.12.23` [Christmas 2026 in the U.S.: Rain Instead of Snow? How El Niño Is Shaping the Holiday Weather—A Complete Guide](https://ai.trend.dmomo.co.kr/2026/12/christmas-2026-in-us-rain-instead-of.html)
+- `2026.12.23` [Henry Trends Explained: From Baek Jin-hee’s Future Husband to His Philosophy on AI](https://ai.trend.dmomo.co.kr/2026/12/henry-trends-explained-from-baek-jin.html)
+- `2026.12.23` [10 Essential Clint Eastwood Films to Watch After His Passing—and a Complete Guide to His Cinematic Legacy](https://ai.trend.dmomo.co.kr/2026/12/10-essential-clint-eastwood-films-to.html)
+- `2026.12.23` [What Is ICETQC? How AI Prediction and Reinforcement Learning Reduce Serverless Cold Starts and Costs](https://ai.trend.dmomo.co.kr/2026/12/what-is-icetqc-how-ai-prediction-and.html)
+- `2026.12.23` [Nintendo’s Live-Action \*The Legend of Zelda\* Movie: First Trailer and 2027 Release Date—Everything You Need to Know](https://ai.trend.dmomo.co.kr/2026/12/nintendos-live-action-legend-of-zelda.html)
+- `2026.12.23` [The Biggest Christmas Trends of 2026: How Families and AI Are Shaping a More Experiential Holiday Season](https://ai.trend.dmomo.co.kr/2026/12/the-biggest-christmas-trends-of-2026.html)
 
 <!-- BLOG-POSTS:END -->
