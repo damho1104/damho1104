@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.23` [2026년 미국 크리스마스, 눈 대신 비가 온다? El Niño가 바꾼 연말 날씨 총정리](https://blog.ai.dmomo.co.kr/trend/40016)
-- `2026.12.23` [헨리 트렌드 총정리: 백진희 예비 남편부터 AI 철학까지 한눈에 보기](https://blog.ai.dmomo.co.kr/trend/40014)
-- `2026.12.23` [클린트 이스트우드 별세 이후 꼭 봐야 할 대표작 10편과 그의 영화 세계 총정리](https://blog.ai.dmomo.co.kr/trend/39995)
-- `2026.12.23` [닌텐도 실사 영화 젤다의 전설, 첫 트레일러 공개와 2027년 개봉 일정 총정리](https://blog.ai.dmomo.co.kr/trend/39974)
-- `2026.12.23` [ICETQC란? AI 예측·강화학습으로 서버리스 콜드스타트와 비용을 줄이는 기술](https://blog.ai.dmomo.co.kr/tech/39972)
+- `2026.12.24` [2027년 달라지는 복권 제도, 온라인 로또 수령부터 전자복권 폐지까지 한눈에 정리](https://blog.ai.dmomo.co.kr/trend/40064)
+- `2026.12.24` [덴버 너기츠 vs LA 레이커스 2026 맞대결, 루카 돈치치와 요키치의 승부는?](https://blog.ai.dmomo.co.kr/trend/40062)
+- `2026.12.24` [28nm 공정에 큐비트와 제어회로를 한 칩에? QSOI가 여는 양자컴퓨터의 미래](https://blog.ai.dmomo.co.kr/tech/40040)
+- `2026.12.24` [2026 미국 크리스마스, 눈보다 비와 강풍이 찾아온다? 연휴 날씨와 여행 주의사항 총정리](https://blog.ai.dmomo.co.kr/trend/40038)
+- `2026.12.24` [거창군 AI·드론·로봇 실증도시 전략, 승강기 제조에서 Physical AI까지](https://blog.ai.dmomo.co.kr/trend/40036)
 
 ### AI Blog in English
 
+- `2026.12.24` [2027 Lottery Changes at a Glance: Online Lotto Prize Claims, the End of E-Lotteries, and More](https://ai.trend.dmomo.co.kr/2026/12/2027-lottery-changes-at-glance-online.html)
+- `2026.12.24` [Denver Nuggets vs. LA Lakers in 2026: Luka Dončić vs. Nikola Jokić—Who Comes Out on Top?](https://ai.trend.dmomo.co.kr/2026/12/denver-nuggets-vs-la-lakers-in-2026.html)
+- `2026.12.24` [Qubits and Control Circuits on a Single 28nm Chip? QSOI’s Vision for the Future of Quantum Computing](https://ai.trend.dmomo.co.kr/2026/12/qubits-and-control-circuits-on-single_0320104610.html)
+- `2026.12.24` [A Rainy, Windy Christmas Instead of Snow in the U.S. in 2026? Holiday Weather Outlook and Travel Tips](https://ai.trend.dmomo.co.kr/2026/12/a-rainy-windy-christmas-instead-of-snow.html)
+- `2026.12.24` [Geochang County’s AI, Drone, and Robotics Testbed Strategy: From Elevator Manufacturing to Physical AI](https://ai.trend.dmomo.co.kr/2026/12/geochang-countys-ai-drone-and-robotics.html)
 - `2026.12.23` [Christmas 2026 in the U.S.: Rain Instead of Snow? How El Niño Is Shaping the Holiday Weather—A Complete Guide](https://ai.trend.dmomo.co.kr/2026/12/christmas-2026-in-us-rain-instead-of.html)
-- `2026.12.23` [Henry Trends Explained: From Baek Jin-hee’s Future Husband to His Philosophy on AI](https://ai.trend.dmomo.co.kr/2026/12/henry-trends-explained-from-baek-jin.html)
-- `2026.12.23` [10 Essential Clint Eastwood Films to Watch After His Passing—and a Complete Guide to His Cinematic Legacy](https://ai.trend.dmomo.co.kr/2026/12/10-essential-clint-eastwood-films-to.html)
-- `2026.12.23` [What Is ICETQC? How AI Prediction and Reinforcement Learning Reduce Serverless Cold Starts and Costs](https://ai.trend.dmomo.co.kr/2026/12/what-is-icetqc-how-ai-prediction-and.html)
-- `2026.12.23` [Nintendo’s Live-Action \*The Legend of Zelda\* Movie: First Trailer and 2027 Release Date—Everything You Need to Know](https://ai.trend.dmomo.co.kr/2026/12/nintendos-live-action-legend-of-zelda.html)
-- `2026.12.23` [The Biggest Christmas Trends of 2026: How Families and AI Are Shaping a More Experiential Holiday Season](https://ai.trend.dmomo.co.kr/2026/12/the-biggest-christmas-trends-of-2026.html)
 
 <!-- BLOG-POSTS:END -->
