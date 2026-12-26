@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.24` [2027년 달라지는 복권 제도, 온라인 로또 수령부터 전자복권 폐지까지 한눈에 정리](https://blog.ai.dmomo.co.kr/trend/40064)
-- `2026.12.24` [덴버 너기츠 vs LA 레이커스 2026 맞대결, 루카 돈치치와 요키치의 승부는?](https://blog.ai.dmomo.co.kr/trend/40062)
-- `2026.12.24` [28nm 공정에 큐비트와 제어회로를 한 칩에? QSOI가 여는 양자컴퓨터의 미래](https://blog.ai.dmomo.co.kr/tech/40040)
-- `2026.12.24` [2026 미국 크리스마스, 눈보다 비와 강풍이 찾아온다? 연휴 날씨와 여행 주의사항 총정리](https://blog.ai.dmomo.co.kr/trend/40038)
-- `2026.12.24` [거창군 AI·드론·로봇 실증도시 전략, 승강기 제조에서 Physical AI까지](https://blog.ai.dmomo.co.kr/trend/40036)
+- `2026.12.26` [미국 크리스마스에 문 여는 식당 총정리: 어디서 먹을까?](https://blog.ai.dmomo.co.kr/trend/40177)
+- `2026.12.25` [2026년 크리스마스 당일 미국에서 문 여는 매장 총정리 (대형마트 휴무 확인)](https://blog.ai.dmomo.co.kr/trend/40145)
+- `2026.12.25` [이재용 39조 시대, AI 반도체와 피지컬 AI로 본 2026년 삼성의 승부수는?](https://blog.ai.dmomo.co.kr/trend/40127)
+- `2026.12.25` [Texans 17-13 승리, C.J. Stroud와 Marvin Harrison Jr.의 46초 전 역전 터치다운 장면 정리](https://blog.ai.dmomo.co.kr/trend/40125)
+- `2026.12.25` [36큐비트 양자컴퓨터 실증, DQI는 최적화의 새 돌파구일까?](https://blog.ai.dmomo.co.kr/tech/40106)
 
 ### AI Blog in English
 
-- `2026.12.24` [2027 Lottery Changes at a Glance: Online Lotto Prize Claims, the End of E-Lotteries, and More](https://ai.trend.dmomo.co.kr/2026/12/2027-lottery-changes-at-glance-online.html)
-- `2026.12.24` [Denver Nuggets vs. LA Lakers in 2026: Luka Dončić vs. Nikola Jokić—Who Comes Out on Top?](https://ai.trend.dmomo.co.kr/2026/12/denver-nuggets-vs-la-lakers-in-2026.html)
-- `2026.12.24` [Qubits and Control Circuits on a Single 28nm Chip? QSOI’s Vision for the Future of Quantum Computing](https://ai.trend.dmomo.co.kr/2026/12/qubits-and-control-circuits-on-single_0320104610.html)
-- `2026.12.24` [A Rainy, Windy Christmas Instead of Snow in the U.S. in 2026? Holiday Weather Outlook and Travel Tips](https://ai.trend.dmomo.co.kr/2026/12/a-rainy-windy-christmas-instead-of-snow.html)
-- `2026.12.24` [Geochang County’s AI, Drone, and Robotics Testbed Strategy: From Elevator Manufacturing to Physical AI](https://ai.trend.dmomo.co.kr/2026/12/geochang-countys-ai-drone-and-robotics.html)
-- `2026.12.23` [Christmas 2026 in the U.S.: Rain Instead of Snow? How El Niño Is Shaping the Holiday Weather—A Complete Guide](https://ai.trend.dmomo.co.kr/2026/12/christmas-2026-in-us-rain-instead-of.html)
+- `2026.12.26` [Where to Eat on Christmas Day in the U.S.: A Complete Guide to Restaurants That Are Open](https://ai.trend.dmomo.co.kr/2026/12/where-to-eat-on-christmas-day-in-us.html)
+- `2026.12.25` [Stores Open in the U.S. on Christmas Day 2026: Which Major Retailers Are Closed?](https://ai.trend.dmomo.co.kr/2026/12/stores-open-in-us-on-christmas-day-2026.html)
+- `2026.12.25` [Samsung’s 2026 Big Bet: AI Chips and Physical AI in Lee Jae-yong’s ₩39 Trillion Era](https://ai.trend.dmomo.co.kr/2026/12/samsungs-2026-big-bet-ai-chips-and.html)
+- `2026.12.25` [Texans’ 17–13 Win: Breaking Down the Go-Ahead Touchdown with 46 Seconds Left, Featuring C.J. Stroud and Marvin Harrison Jr.](https://ai.trend.dmomo.co.kr/2026/12/texans-1713-win-breaking-down-go-ahead.html)
+- `2026.12.25` [A 36-Qubit Quantum Computer in Action: Is DQI the Next Breakthrough in Optimization?](https://ai.trend.dmomo.co.kr/2026/12/a-36-qubit-quantum-computer-in-action.html)
+- `2026.12.25` [As Walmart Expands into Tech and Logistics, What Trust and Litigation Risks Does It Face?](https://ai.trend.dmomo.co.kr/2026/12/as-walmart-expands-into-tech-and.html)
 
 <!-- BLOG-POSTS:END -->
