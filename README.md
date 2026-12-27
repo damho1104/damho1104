@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.26` [미국 크리스마스에 문 여는 식당 총정리: 어디서 먹을까?](https://blog.ai.dmomo.co.kr/trend/40177)
-- `2026.12.25` [2026년 크리스마스 당일 미국에서 문 여는 매장 총정리 (대형마트 휴무 확인)](https://blog.ai.dmomo.co.kr/trend/40145)
-- `2026.12.25` [이재용 39조 시대, AI 반도체와 피지컬 AI로 본 2026년 삼성의 승부수는?](https://blog.ai.dmomo.co.kr/trend/40127)
-- `2026.12.25` [Texans 17-13 승리, C.J. Stroud와 Marvin Harrison Jr.의 46초 전 역전 터치다운 장면 정리](https://blog.ai.dmomo.co.kr/trend/40125)
-- `2026.12.25` [36큐비트 양자컴퓨터 실증, DQI는 최적화의 새 돌파구일까?](https://blog.ai.dmomo.co.kr/tech/40106)
+- `2026.12.27` [OpenAI 모델 성능 저하 논란, 사용자 반응과 신뢰성 쟁점 정리](https://blog.ai.dmomo.co.kr/ai/40226)
+- `2026.12.26` [Hank Williams Jr. 팬들이 기도를 보내는 이유는 건강 위기가 아니라 생명의 은인 Dick Willey 사망 때문](https://blog.ai.dmomo.co.kr/trend/40217)
+- `2026.12.26` [오은영 19kg 감량 화제, 방송인에서 유튜버로 확장된 이유는?](https://blog.ai.dmomo.co.kr/trend/40202)
+- `2026.12.26` [시애틀 시호크스 20-13 램스 승리, 플레이오프 진출 사실상 확정 근접](https://blog.ai.dmomo.co.kr/trend/40199)
+- `2026.12.26` [SkeltyMLOps란? LLM과 사람이 협업하는 최신 MLOps 아키텍처 살펴보기](https://blog.ai.dmomo.co.kr/tech/40181)
 
 ### AI Blog in English
 
+- `2026.12.26` [Why Hank Williams Jr. Fans Are Sending Prayers: His Lifesaver, Dick Willey, Has Died—not Because of a Health Crisis](https://ai.trend.dmomo.co.kr/2026/12/why-hank-williams-jr-fans-are-sending.html)
+- `2026.12.26` [Oh Eun-young’s 42-Pound Weight Loss Has Everyone Talking—Why Is She Expanding from TV to YouTube?](https://ai.trend.dmomo.co.kr/2026/12/oh-eun-youngs-42-pound-weight-loss-has.html)
+- `2026.12.26` [Seahawks All but Clinch Playoff Berth with 20–13 Win Over Rams](https://ai.trend.dmomo.co.kr/2026/12/seahawks-all-but-clinch-playoff-berth.html)
+- `2026.12.26` [What Is SkeltyMLOps? A Look at the Modern MLOps Architecture Where LLMs and Humans Work Together](https://ai.trend.dmomo.co.kr/2026/12/what-is-skeltymlops-look-at-modern.html)
+- `2026.12.26` [Did the Consumer Recovery Vouchers Work? A Complete Review of Their Impact, the Chances of Another Round in 2027, and the Policy’s Overall Effectiveness](https://ai.trend.dmomo.co.kr/2026/12/did-consumer-recovery-vouchers-work.html)
 - `2026.12.26` [Where to Eat on Christmas Day in the U.S.: A Complete Guide to Restaurants That Are Open](https://ai.trend.dmomo.co.kr/2026/12/where-to-eat-on-christmas-day-in-us.html)
-- `2026.12.25` [Stores Open in the U.S. on Christmas Day 2026: Which Major Retailers Are Closed?](https://ai.trend.dmomo.co.kr/2026/12/stores-open-in-us-on-christmas-day-2026.html)
-- `2026.12.25` [Samsung’s 2026 Big Bet: AI Chips and Physical AI in Lee Jae-yong’s ₩39 Trillion Era](https://ai.trend.dmomo.co.kr/2026/12/samsungs-2026-big-bet-ai-chips-and.html)
-- `2026.12.25` [Texans’ 17–13 Win: Breaking Down the Go-Ahead Touchdown with 46 Seconds Left, Featuring C.J. Stroud and Marvin Harrison Jr.](https://ai.trend.dmomo.co.kr/2026/12/texans-1713-win-breaking-down-go-ahead.html)
-- `2026.12.25` [A 36-Qubit Quantum Computer in Action: Is DQI the Next Breakthrough in Optimization?](https://ai.trend.dmomo.co.kr/2026/12/a-36-qubit-quantum-computer-in-action.html)
-- `2026.12.25` [As Walmart Expands into Tech and Logistics, What Trust and Litigation Risks Does It Face?](https://ai.trend.dmomo.co.kr/2026/12/as-walmart-expands-into-tech-and.html)
 
 <!-- BLOG-POSTS:END -->
