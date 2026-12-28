@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.27` [OpenAI 모델 성능 저하 논란, 사용자 반응과 신뢰성 쟁점 정리](https://blog.ai.dmomo.co.kr/ai/40226)
-- `2026.12.26` [Hank Williams Jr. 팬들이 기도를 보내는 이유는 건강 위기가 아니라 생명의 은인 Dick Willey 사망 때문](https://blog.ai.dmomo.co.kr/trend/40217)
-- `2026.12.26` [오은영 19kg 감량 화제, 방송인에서 유튜버로 확장된 이유는?](https://blog.ai.dmomo.co.kr/trend/40202)
-- `2026.12.26` [시애틀 시호크스 20-13 램스 승리, 플레이오프 진출 사실상 확정 근접](https://blog.ai.dmomo.co.kr/trend/40199)
-- `2026.12.26` [SkeltyMLOps란? LLM과 사람이 협업하는 최신 MLOps 아키텍처 살펴보기](https://blog.ai.dmomo.co.kr/tech/40181)
+- `2026.12.27` [서희원 신혼집 매각 138억, 구준엽이 떠안은 현실은?](https://blog.ai.dmomo.co.kr/trend/40283)
+- `2026.12.27` [손영권 근황 총정리: 삼성 전 CSO가 김자연과 공개한 신혼 라이프](https://blog.ai.dmomo.co.kr/trend/40265)
+- `2026.12.27` [워싱턴 커맨더스, 0-10 열세 뒤집고 바이킹스 17-10 격파한 역전 비결](https://blog.ai.dmomo.co.kr/trend/40262)
+- `2026.12.27` [Bengals vs Colts 2026 Week 16 경기 분석, 러닝 공격과 Joe Burrow 패싱의 승부는?](https://blog.ai.dmomo.co.kr/trend/40241)
+- `2026.12.27` [클라우드 경매의 미래, F-RSAC가 가격·자원 배분과 서비스 위험을 함께 최적화하는 방법](https://blog.ai.dmomo.co.kr/tech/40238)
 
 ### AI Blog in English
 
-- `2026.12.26` [Why Hank Williams Jr. Fans Are Sending Prayers: His Lifesaver, Dick Willey, Has Died—not Because of a Health Crisis](https://ai.trend.dmomo.co.kr/2026/12/why-hank-williams-jr-fans-are-sending.html)
-- `2026.12.26` [Oh Eun-young’s 42-Pound Weight Loss Has Everyone Talking—Why Is She Expanding from TV to YouTube?](https://ai.trend.dmomo.co.kr/2026/12/oh-eun-youngs-42-pound-weight-loss-has.html)
-- `2026.12.26` [Seahawks All but Clinch Playoff Berth with 20–13 Win Over Rams](https://ai.trend.dmomo.co.kr/2026/12/seahawks-all-but-clinch-playoff-berth.html)
-- `2026.12.26` [What Is SkeltyMLOps? A Look at the Modern MLOps Architecture Where LLMs and Humans Work Together](https://ai.trend.dmomo.co.kr/2026/12/what-is-skeltymlops-look-at-modern.html)
-- `2026.12.26` [Did the Consumer Recovery Vouchers Work? A Complete Review of Their Impact, the Chances of Another Round in 2027, and the Policy’s Overall Effectiveness](https://ai.trend.dmomo.co.kr/2026/12/did-consumer-recovery-vouchers-work.html)
-- `2026.12.26` [Where to Eat on Christmas Day in the U.S.: A Complete Guide to Restaurants That Are Open](https://ai.trend.dmomo.co.kr/2026/12/where-to-eat-on-christmas-day-in-us.html)
+- `2026.12.27` [Seo Hee-won’s Newlywed Home Sells for ₩13.8 Billion—What Reality Is Koo Jun-yup Left Facing?](https://ai.trend.dmomo.co.kr/2026/12/seo-hee-wons-newlywed-home-sells-for.html)
+- `2026.12.27` [Sohn Young-kwon’s Life Today: Former Samsung CSO Shares a Glimpse of Newlywed Life with Kim Ja-yeon](https://ai.trend.dmomo.co.kr/2026/12/sohn-young-kwons-life-today-former.html)
+- `2026.12.27` [How the Washington Commanders Came Back from a 10-0 Deficit to Beat the Vikings 17-10](https://ai.trend.dmomo.co.kr/2026/12/how-washington-commanders-came-back.html)
+- `2026.12.27` [Bengals vs. Colts: 2026 Week 16 Game Analysis—Will the Running Game or Joe Burrow’s Passing Come Out on Top?](https://ai.trend.dmomo.co.kr/2026/12/bengals-vs-colts-2026-week-16-game.html)
+- `2026.12.27` [The Future of Cloud Auctions: How F-RSAC Optimizes Pricing, Resource Allocation, and Service Risk Together](https://ai.trend.dmomo.co.kr/2026/12/the-future-of-cloud-auctions-how-f-rsac.html)
+- `2026.12.27` [Tottenham Beat Bournemouth 1-0 as Maddison’s Winner Ends Four-Game Winless Run](https://ai.trend.dmomo.co.kr/2026/12/tottenham-beat-bournemouth-1-0-as.html)
 
 <!-- BLOG-POSTS:END -->
