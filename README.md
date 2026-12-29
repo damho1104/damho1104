@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2026.12.28` [잭슨빌 재규어스 27-24 승리, 트레버 로렌스 복귀전이 던진 AFC 플레이오프 신호](https://blog.ai.dmomo.co.kr/trend/40325)
+- `2026.12.28` [뉴욕 제츠 34-0 완승, 패트리어츠 플레이오프 경쟁에 치명타 입히다](https://blog.ai.dmomo.co.kr/trend/40304)
+- `2026.12.28` [오픈소스 LLM 혁신은 소수에 집중? 255만 모델 계보를 분석한 MDI란 무엇인가?](https://blog.ai.dmomo.co.kr/tech/40301)
+- `2026.12.28` [제츠 34-0 완파, 패트리어츠 97야드에 묶인 이유는?](https://blog.ai.dmomo.co.kr/trend/40299)
 - `2026.12.27` [서희원 신혼집 매각 138억, 구준엽이 떠안은 현실은?](https://blog.ai.dmomo.co.kr/trend/40283)
-- `2026.12.27` [손영권 근황 총정리: 삼성 전 CSO가 김자연과 공개한 신혼 라이프](https://blog.ai.dmomo.co.kr/trend/40265)
-- `2026.12.27` [워싱턴 커맨더스, 0-10 열세 뒤집고 바이킹스 17-10 격파한 역전 비결](https://blog.ai.dmomo.co.kr/trend/40262)
-- `2026.12.27` [Bengals vs Colts 2026 Week 16 경기 분석, 러닝 공격과 Joe Burrow 패싱의 승부는?](https://blog.ai.dmomo.co.kr/trend/40241)
-- `2026.12.27` [클라우드 경매의 미래, F-RSAC가 가격·자원 배분과 서비스 위험을 함께 최적화하는 방법](https://blog.ai.dmomo.co.kr/tech/40238)
 
 ### AI Blog in English
 
+- `2026.12.28` [Trevor Lawrence Returns as the Jaguars Win 27–24 and Send an AFC Playoff Warning](https://ai.trend.dmomo.co.kr/2026/12/trevor-lawrence-returns-as-jaguars-win.html)
+- `2026.12.28` [New York Jets’ 34–0 Blowout Deals a Fatal Blow to the Patriots’ Playoff Hopes](https://ai.trend.dmomo.co.kr/2026/12/new-york-jets-340-blowout-deals-fatal.html)
+- `2026.12.28` [Is Open-Source LLM Innovation Concentrated in the Hands of a Few? What Is MDI, the Analysis of 2.55 Million Model Lineages?](https://ai.trend.dmomo.co.kr/2026/12/is-open-source-llm-innovation.html)
+- `2026.12.28` [Jets Blank Patriots 34–0: How Did New England Manage Just 97 Yards?](https://ai.trend.dmomo.co.kr/2026/12/jets-blank-patriots-340-how-did-new.html)
 - `2026.12.27` [Seo Hee-won’s Newlywed Home Sells for ₩13.8 Billion—What Reality Is Koo Jun-yup Left Facing?](https://ai.trend.dmomo.co.kr/2026/12/seo-hee-wons-newlywed-home-sells-for.html)
 - `2026.12.27` [Sohn Young-kwon’s Life Today: Former Samsung CSO Shares a Glimpse of Newlywed Life with Kim Ja-yeon](https://ai.trend.dmomo.co.kr/2026/12/sohn-young-kwons-life-today-former.html)
-- `2026.12.27` [How the Washington Commanders Came Back from a 10-0 Deficit to Beat the Vikings 17-10](https://ai.trend.dmomo.co.kr/2026/12/how-washington-commanders-came-back.html)
-- `2026.12.27` [Bengals vs. Colts: 2026 Week 16 Game Analysis—Will the Running Game or Joe Burrow’s Passing Come Out on Top?](https://ai.trend.dmomo.co.kr/2026/12/bengals-vs-colts-2026-week-16-game.html)
-- `2026.12.27` [The Future of Cloud Auctions: How F-RSAC Optimizes Pricing, Resource Allocation, and Service Risk Together](https://ai.trend.dmomo.co.kr/2026/12/the-future-of-cloud-auctions-how-f-rsac.html)
-- `2026.12.27` [Tottenham Beat Bournemouth 1-0 as Maddison’s Winner Ends Four-Game Winless Run](https://ai.trend.dmomo.co.kr/2026/12/tottenham-beat-bournemouth-1-0-as.html)
 
 <!-- BLOG-POSTS:END -->
