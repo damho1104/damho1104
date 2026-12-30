@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.28` [잭슨빌 재규어스 27-24 승리, 트레버 로렌스 복귀전이 던진 AFC 플레이오프 신호](https://blog.ai.dmomo.co.kr/trend/40325)
-- `2026.12.28` [뉴욕 제츠 34-0 완승, 패트리어츠 플레이오프 경쟁에 치명타 입히다](https://blog.ai.dmomo.co.kr/trend/40304)
-- `2026.12.28` [오픈소스 LLM 혁신은 소수에 집중? 255만 모델 계보를 분석한 MDI란 무엇인가?](https://blog.ai.dmomo.co.kr/tech/40301)
-- `2026.12.28` [제츠 34-0 완파, 패트리어츠 97야드에 묶인 이유는?](https://blog.ai.dmomo.co.kr/trend/40299)
-- `2026.12.27` [서희원 신혼집 매각 138억, 구준엽이 떠안은 현실은?](https://blog.ai.dmomo.co.kr/trend/40283)
+- `2026.12.30` [Draymond Green 워리어스 이별 Anthony Davis 영입 트레이드 총정리](https://blog.ai.dmomo.co.kr/trend/40439)
+- `2026.12.29` [뉴욕 자이언츠, 디트로이트전 패배에도 NFC East 선두 유지한 이유는?](https://blog.ai.dmomo.co.kr/trend/40416)
+- `2026.12.29` [사미자 건강보험료 월 120만 원, 집 산 뒤 드러난 노후 현금흐름의 현실](https://blog.ai.dmomo.co.kr/trend/40397)
+- `2026.12.29` [라이언스 4연승 질주, 베어스전이 NFC North 우승 향방 가른다?](https://blog.ai.dmomo.co.kr/trend/40396)
+- `2026.12.29` [최신 RAG RM³CHM이란? 멀티모달·다국어 증거를 스스로 찾아 진화하는 기술 살펴보기](https://blog.ai.dmomo.co.kr/tech/40371)
 
 ### AI Blog in English
 
-- `2026.12.28` [Trevor Lawrence Returns as the Jaguars Win 27–24 and Send an AFC Playoff Warning](https://ai.trend.dmomo.co.kr/2026/12/trevor-lawrence-returns-as-jaguars-win.html)
-- `2026.12.28` [New York Jets’ 34–0 Blowout Deals a Fatal Blow to the Patriots’ Playoff Hopes](https://ai.trend.dmomo.co.kr/2026/12/new-york-jets-340-blowout-deals-fatal.html)
-- `2026.12.28` [Is Open-Source LLM Innovation Concentrated in the Hands of a Few? What Is MDI, the Analysis of 2.55 Million Model Lineages?](https://ai.trend.dmomo.co.kr/2026/12/is-open-source-llm-innovation.html)
-- `2026.12.28` [Jets Blank Patriots 34–0: How Did New England Manage Just 97 Yards?](https://ai.trend.dmomo.co.kr/2026/12/jets-blank-patriots-340-how-did-new.html)
-- `2026.12.27` [Seo Hee-won’s Newlywed Home Sells for ₩13.8 Billion—What Reality Is Koo Jun-yup Left Facing?](https://ai.trend.dmomo.co.kr/2026/12/seo-hee-wons-newlywed-home-sells-for.html)
-- `2026.12.27` [Sohn Young-kwon’s Life Today: Former Samsung CSO Shares a Glimpse of Newlywed Life with Kim Ja-yeon](https://ai.trend.dmomo.co.kr/2026/12/sohn-young-kwons-life-today-former.html)
+- `2026.12.29` [Why the New York Giants Still Lead the NFC East Despite Losing to Detroit](https://ai.trend.dmomo.co.kr/2026/12/why-new-york-giants-still-lead-nfc-east.html)
+- `2026.12.29` [Samija Pays ₩1.2 Million a Month for Health Insurance: The Retirement Cash-Flow Reality After Buying a Home](https://ai.trend.dmomo.co.kr/2026/12/samija-pays-12-million-month-for-health.html)
+- `2026.12.29` [Lions Riding a Four-Game Win Streak—Could the Bears Game Decide the NFC North Title?](https://ai.trend.dmomo.co.kr/2026/12/lions-riding-four-game-win-streakcould.html)
+- `2026.12.29` [What Is RAG RM³CHM? Exploring the Latest Technology That Evolves by Finding Its Own Multimodal, Multilingual Evidence](https://ai.trend.dmomo.co.kr/2026/12/what-is-rag-rmchm-exploring-latest.html)
+- `2026.12.29` [U.S. Airstrikes on Havana, Cuba: What Trump Claims—and the International Law Questions at Stake?](https://ai.trend.dmomo.co.kr/2026/12/us-airstrikes-on-havana-cuba-what-trump.html)
+- `2026.12.29` [Karina Ranks No. 2 in the World in 2026: What Gives This Global Visual Icon Her Edge?](https://ai.trend.dmomo.co.kr/2026/12/karina-ranks-no-2-in-world-in-2026-what.html)
 
 <!-- BLOG-POSTS:END -->
