@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.30` [Draymond Green 워리어스 이별 Anthony Davis 영입 트레이드 총정리](https://blog.ai.dmomo.co.kr/trend/40439)
-- `2026.12.29` [뉴욕 자이언츠, 디트로이트전 패배에도 NFC East 선두 유지한 이유는?](https://blog.ai.dmomo.co.kr/trend/40416)
-- `2026.12.29` [사미자 건강보험료 월 120만 원, 집 산 뒤 드러난 노후 현금흐름의 현실](https://blog.ai.dmomo.co.kr/trend/40397)
-- `2026.12.29` [라이언스 4연승 질주, 베어스전이 NFC North 우승 향방 가른다?](https://blog.ai.dmomo.co.kr/trend/40396)
-- `2026.12.29` [최신 RAG RM³CHM이란? 멀티모달·다국어 증거를 스스로 찾아 진화하는 기술 살펴보기](https://blog.ai.dmomo.co.kr/tech/40371)
+- `2026.12.31` [Penn State, 후반 무득점 수비로 Kentucky 꺾고 Music City Bowl 역전승](https://blog.ai.dmomo.co.kr/trend/40505)
+- `2026.12.30` [미국 DOE 비상명령 확대, 2026 겨울 전력망 위기의 실체는? 데이터센터와 석탄발전 쟁점 총정리](https://blog.ai.dmomo.co.kr/trend/40482)
+- `2026.12.30` [서인영 재혼부터 유튜브 복귀까지, 2026년 이미지 리셋의 모든 것](https://blog.ai.dmomo.co.kr/trend/40480)
+- `2026.12.30` [2026년 말 생계 위기의 진짜 실체, 월급만으로 버틸 수 없는 이유는?](https://blog.ai.dmomo.co.kr/trend/40461)
+- `2026.12.30` [스마트시티 IoT의 미래, X-EdgeCity 미들웨어는 무엇이 다를까?](https://blog.ai.dmomo.co.kr/tech/40443)
 
 ### AI Blog in English
 
-- `2026.12.29` [Why the New York Giants Still Lead the NFC East Despite Losing to Detroit](https://ai.trend.dmomo.co.kr/2026/12/why-new-york-giants-still-lead-nfc-east.html)
-- `2026.12.29` [Samija Pays ₩1.2 Million a Month for Health Insurance: The Retirement Cash-Flow Reality After Buying a Home](https://ai.trend.dmomo.co.kr/2026/12/samija-pays-12-million-month-for-health.html)
-- `2026.12.29` [Lions Riding a Four-Game Win Streak—Could the Bears Game Decide the NFC North Title?](https://ai.trend.dmomo.co.kr/2026/12/lions-riding-four-game-win-streakcould.html)
-- `2026.12.29` [What Is RAG RM³CHM? Exploring the Latest Technology That Evolves by Finding Its Own Multimodal, Multilingual Evidence](https://ai.trend.dmomo.co.kr/2026/12/what-is-rag-rmchm-exploring-latest.html)
-- `2026.12.29` [U.S. Airstrikes on Havana, Cuba: What Trump Claims—and the International Law Questions at Stake?](https://ai.trend.dmomo.co.kr/2026/12/us-airstrikes-on-havana-cuba-what-trump.html)
-- `2026.12.29` [Karina Ranks No. 2 in the World in 2026: What Gives This Global Visual Icon Her Edge?](https://ai.trend.dmomo.co.kr/2026/12/karina-ranks-no-2-in-world-in-2026-what.html)
+- `2026.12.30` [U.S. Department of Energy Expands Emergency Orders: What’s Really Driving the 2026 Winter Grid Crisis? A Complete Look at Data Centers and Coal Power](https://ai.trend.dmomo.co.kr/2026/12/us-department-of-energy-expands.html)
+- `2026.12.30` [From Seo In-young’s Remarriage to Her YouTube Comeback: Her 2026 Image Reset, Explained](https://ai.trend.dmomo.co.kr/2026/12/from-seo-in-youngs-remarriage-to-her.html)
+- `2026.12.30` [The Reality of the 2026 Cost-of-Living Crisis: Why a Paycheck Alone Is No Longer Enough to Get By](https://ai.trend.dmomo.co.kr/2026/12/the-reality-of-2026-cost-of-living.html)
+- `2026.12.30` [The Future of Smart City IoT: What Makes X-EdgeCity Middleware Different?](https://ai.trend.dmomo.co.kr/2026/12/the-future-of-smart-city-iot-what-makes.html)
+- `2026.12.30` [Samsung Electro-Mechanics: An AI Data Center Winner—Could Operating Profit Reach ₩4 Trillion by 2027?](https://ai.trend.dmomo.co.kr/2026/12/samsung-electro-mechanics-ai-data.html)
+- `2026.12.30` [Draymond Green’s Warriors Departure and the Trade to Bring in Anthony Davis: A Complete Breakdown](https://ai.trend.dmomo.co.kr/2026/12/draymond-greens-warriors-departure-and.html)
 
 <!-- BLOG-POSTS:END -->
