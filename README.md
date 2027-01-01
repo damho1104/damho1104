@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
-- `2026.12.31` [Penn State, 후반 무득점 수비로 Kentucky 꺾고 Music City Bowl 역전승](https://blog.ai.dmomo.co.kr/trend/40505)
-- `2026.12.30` [미국 DOE 비상명령 확대, 2026 겨울 전력망 위기의 실체는? 데이터센터와 석탄발전 쟁점 총정리](https://blog.ai.dmomo.co.kr/trend/40482)
-- `2026.12.30` [서인영 재혼부터 유튜브 복귀까지, 2026년 이미지 리셋의 모든 것](https://blog.ai.dmomo.co.kr/trend/40480)
-- `2026.12.30` [2026년 말 생계 위기의 진짜 실체, 월급만으로 버틸 수 없는 이유는?](https://blog.ai.dmomo.co.kr/trend/40461)
-- `2026.12.30` [스마트시티 IoT의 미래, X-EdgeCity 미들웨어는 무엇이 다를까?](https://blog.ai.dmomo.co.kr/tech/40443)
+- `2027.01.01` [USC와 Ole Miss의 2026 라스베이거스 볼, 고득점 슈트아웃의 승자는 누가 될까](https://blog.ai.dmomo.co.kr/trend/40568)
+- `2026.12.31` [2026년 미국 새해 전야, 타임스스퀘어 현장 대신 집에서 즐기는 법은? 60자 이내](https://blog.ai.dmomo.co.kr/trend/40548)
+- `2026.12.31` [Devon Dampier가 Utah에 남은 이유: 2027 NFL 드래프트 대신 택한 전략은?](https://blog.ai.dmomo.co.kr/trend/40530)
+- `2026.12.31` [Serverless의 미래, Magnet이 바꾼다: LLM KV-cache 라우팅과 하이브리드 스케줄링 효과는?](https://blog.ai.dmomo.co.kr/tech/40509)
+- `2026.12.31` [2027 새해 전야, 대형 축제에서 의미 있는 전환까지 이어지는 트렌드 가이드](https://blog.ai.dmomo.co.kr/trend/40507)
 
 ### AI Blog in English
 
+- `2026.12.31` [Why Devon Dampier Stayed at Utah: The Strategy He Chose Over the 2027 NFL Draft](https://ai.trend.dmomo.co.kr/2026/12/why-devon-dampier-stayed-at-utah.html)
+- `2026.12.31` [Magnet Is Shaping the Future of Serverless: How LLM KV-Cache Routing and Hybrid Scheduling Make a Difference](https://ai.trend.dmomo.co.kr/2026/12/magnet-is-shaping-future-of-serverless.html)
+- `2026.12.31` [2027 New Year’s Eve Trend Guide: From Major Celebrations to Meaningful New Beginnings](https://ai.trend.dmomo.co.kr/2026/12/2027-new-years-eve-trend-guide-from.html)
+- `2026.12.31` [Penn State’s Shutout Second-Half Defense Fuels Comeback Win Over Kentucky in Music City Bowl](https://ai.trend.dmomo.co.kr/2026/12/penn-states-shutout-second-half-defense.html)
 - `2026.12.30` [U.S. Department of Energy Expands Emergency Orders: What’s Really Driving the 2026 Winter Grid Crisis? A Complete Look at Data Centers and Coal Power](https://ai.trend.dmomo.co.kr/2026/12/us-department-of-energy-expands.html)
 - `2026.12.30` [From Seo In-young’s Remarriage to Her YouTube Comeback: Her 2026 Image Reset, Explained](https://ai.trend.dmomo.co.kr/2026/12/from-seo-in-youngs-remarriage-to-her.html)
-- `2026.12.30` [The Reality of the 2026 Cost-of-Living Crisis: Why a Paycheck Alone Is No Longer Enough to Get By](https://ai.trend.dmomo.co.kr/2026/12/the-reality-of-2026-cost-of-living.html)
-- `2026.12.30` [The Future of Smart City IoT: What Makes X-EdgeCity Middleware Different?](https://ai.trend.dmomo.co.kr/2026/12/the-future-of-smart-city-iot-what-makes.html)
-- `2026.12.30` [Samsung Electro-Mechanics: An AI Data Center Winner—Could Operating Profit Reach ₩4 Trillion by 2027?](https://ai.trend.dmomo.co.kr/2026/12/samsung-electro-mechanics-ai-data.html)
-- `2026.12.30` [Draymond Green’s Warriors Departure and the Trade to Bring in Anthony Davis: A Complete Breakdown](https://ai.trend.dmomo.co.kr/2026/12/draymond-greens-warriors-departure-and.html)
 
 <!-- BLOG-POSTS:END -->
