@@ -115,19 +115,19 @@ Proxmox에서 서비스를 운영하고, Synology NAS에 데이터를 백업합�
 
 ### AI 블로그
 
+- `2027.01.01` [2027년 뉴욕 타임스스퀘어 Ball Drop, 100만 명이 함께한 미국 새해 카운트다운 총정리](https://blog.ai.dmomo.co.kr/trend/40608)
+- `2027.01.01` [Bengals 37-30 승리, AFC North 우승 확정! Burrow-Iosivas 연장 결승 TD 경기 총정리](https://blog.ai.dmomo.co.kr/trend/40590)
+- `2027.01.01` [양자 오류 정정 속도 높이는 병렬 Transformer 디코더, distance 25를 1μs에 처리할까?](https://blog.ai.dmomo.co.kr/tech/40572)
+- `2027.01.01` [2027년 새해 첫날, 당신의 다짐을 지속시키는 작은 습관의 비밀](https://blog.ai.dmomo.co.kr/trend/40570)
 - `2027.01.01` [USC와 Ole Miss의 2026 라스베이거스 볼, 고득점 슈트아웃의 승자는 누가 될까](https://blog.ai.dmomo.co.kr/trend/40568)
-- `2026.12.31` [2026년 미국 새해 전야, 타임스스퀘어 현장 대신 집에서 즐기는 법은? 60자 이내](https://blog.ai.dmomo.co.kr/trend/40548)
-- `2026.12.31` [Devon Dampier가 Utah에 남은 이유: 2027 NFL 드래프트 대신 택한 전략은?](https://blog.ai.dmomo.co.kr/trend/40530)
-- `2026.12.31` [Serverless의 미래, Magnet이 바꾼다: LLM KV-cache 라우팅과 하이브리드 스케줄링 효과는?](https://blog.ai.dmomo.co.kr/tech/40509)
-- `2026.12.31` [2027 새해 전야, 대형 축제에서 의미 있는 전환까지 이어지는 트렌드 가이드](https://blog.ai.dmomo.co.kr/trend/40507)
 
 ### AI Blog in English
 
+- `2027.01.01` [2027 New York Times Square Ball Drop: Everything You Need to Know About America’s New Year’s Eve Countdown with One Million People](https://ai.trend.dmomo.co.kr/2027/01/2027-new-york-times-square-ball-drop.html)
+- `2027.01.01` [Bengals Win 37–30 to Clinch the AFC North! Full Recap of Burrow-to-Iosivas’ Overtime Game-Winning TD](https://ai.trend.dmomo.co.kr/2026/12/bengals-win-3730-to-clinch-afc-north.html)
+- `2027.01.01` [A Parallel Transformer Decoder for Faster Quantum Error Correction: Can It Process Distance 25 in 1 μs?](https://ai.trend.dmomo.co.kr/2026/12/a-parallel-transformer-decoder-for.html)
+- `2027.01.01` [New Year’s Day 2027: The Secret to Small Habits That Make Your Resolutions Stick](https://ai.trend.dmomo.co.kr/2026/12/new-years-day-2027-secret-to-small.html)
+- `2027.01.01` [USC vs. Ole Miss in the 2026 Las Vegas Bowl: Who Wins the High-Scoring Shootout?](https://ai.trend.dmomo.co.kr/2026/12/usc-vs-ole-miss-in-2026-las-vegas-bowl.html)
 - `2026.12.31` [Why Devon Dampier Stayed at Utah: The Strategy He Chose Over the 2027 NFL Draft](https://ai.trend.dmomo.co.kr/2026/12/why-devon-dampier-stayed-at-utah.html)
-- `2026.12.31` [Magnet Is Shaping the Future of Serverless: How LLM KV-Cache Routing and Hybrid Scheduling Make a Difference](https://ai.trend.dmomo.co.kr/2026/12/magnet-is-shaping-future-of-serverless.html)
-- `2026.12.31` [2027 New Year’s Eve Trend Guide: From Major Celebrations to Meaningful New Beginnings](https://ai.trend.dmomo.co.kr/2026/12/2027-new-years-eve-trend-guide-from.html)
-- `2026.12.31` [Penn State’s Shutout Second-Half Defense Fuels Comeback Win Over Kentucky in Music City Bowl](https://ai.trend.dmomo.co.kr/2026/12/penn-states-shutout-second-half-defense.html)
-- `2026.12.30` [U.S. Department of Energy Expands Emergency Orders: What’s Really Driving the 2026 Winter Grid Crisis? A Complete Look at Data Centers and Coal Power](https://ai.trend.dmomo.co.kr/2026/12/us-department-of-energy-expands.html)
-- `2026.12.30` [From Seo In-young’s Remarriage to Her YouTube Comeback: Her 2026 Image Reset, Explained](https://ai.trend.dmomo.co.kr/2026/12/from-seo-in-youngs-remarriage-to-her.html)
 
 <!-- BLOG-POSTS:END -->
